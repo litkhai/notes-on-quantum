@@ -2,6 +2,101 @@
  {
   "id": "hw-001",
   "category": "hardware",
+  "title": "Surface-code logical operations on a superconducting quantum processor",
+  "source": "Science (USTC, Lin et al.)",
+  "date": "2026-12-03",
+  "date_precision": "day",
+  "url": "https://www.science.org/doi/10.1126/science.aek2102",
+  "summary_ko": "중국과기대(USTC, 판젠웨이 연구팀)가 107큐비트 초전도 프로세서에서 거리-3 표면 코드 패치에 격자 수술·코드 변형을 적용해 논리 CNOT·H·S(클리퍼드 생성 집합) 게이트와 논리 상태 라우팅을 사후선택 없이 구현했다고 Science에 발표했다. 초전도 표면 코드 실험을 '보호된 논리 메모리'에서 '능동적 논리 연산' 단계로 끌어올렸다는 평가다. 다만 논리 CNOT 충실도가 55% 수준으로 낮고, 코드 거리 확대에 따른 충실도 향상은 아직 보여주지 못했다.",
+  "summary_en": "USTC realized logical CNOT, H and S gates via lattice surgery on distance-3 surface-code patches of a 107-qubit superconducting processor without postselection (Science).",
+  "tags": [
+   "error-correction",
+   "surface-code",
+   "lattice-surgery",
+   "superconducting",
+   "China"
+  ],
+  "entities": [
+   "USTC"
+  ],
+  "importance": 4,
+  "added": "2026-12-07",
+  "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/65"
+ },
+ {
+  "id": "hw-002",
+  "category": "hardware",
+  "title": "Quantinuum Demonstrates First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding",
+  "source": "Quantinuum",
+  "date": "2026-12-02",
+  "date_precision": "day",
+  "url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding",
+  "summary_ko": "퀀티누엄이 Helios에서 NVIDIA NVQLink로 연결한 Grace Hopper GPU 실시간 디코딩으로 범용 내결함성 논리 연산을 수행했다고 발표했다(프리프린트). 논리 큐비트 8개를 물리 큐비트 30개에 담는 Bring 코드를 결합했고, 7번의 측정 기반 분기(128개 경로)마다 디코더가 제때 결과를 돌려줬다. 별도 벤치마크에서 GPU 디코딩은 연산 계층당 실효 논리 오류율을 10.79%에서 0.719%로 약 15배 낮췄다.",
+  "summary_en": "Quantinuum ran a universal fault-tolerant logical computation on Helios guided by real-time NVIDIA GPU decoding via NVQLink, using Bring's code (8 logical in 30 physical qubits).",
+  "tags": [
+   "error-correction",
+   "decoding",
+   "GPU",
+   "trapped-ion",
+   "NVQLink"
+  ],
+  "entities": [
+   "Quantinuum",
+   "NVIDIA"
+  ],
+  "importance": 4,
+  "added": "2026-12-07",
+  "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/66"
+ },
+ {
+  "id": "hw-003",
+  "category": "hardware",
+  "title": "Infleqtion to Install First Neutral Atom Quantum Computer at NVIDIA Accelerated Quantum Research Center",
+  "source": "Infleqtion",
+  "date": "2026-12-01",
+  "date_precision": "day",
+  "url": "https://infleqtion.com/newsroom/announcements/infleqtion-neutral-atom-quantum-computer-at-nvidia-nvaqc/",
+  "summary_ko": "Infleqtion이 중성원자 양자컴퓨터 Sqale을 NVIDIA 가속 양자연구센터(NVAQC)에 설치해 GB200 NVL72와 NVQLink로 연결한다고 발표했다. 오류정정과 내결함성 응용 연구가 목적이며, NVAQC에 들어가는 첫 중성원자 시스템이다.",
+  "summary_en": "Infleqtion will install its Sqale neutral-atom computer at NVIDIA's NVAQC, linked to a GB200 NVL72 via NVQLink.",
+  "tags": [
+   "neutral-atom",
+   "HPC",
+   "NVIDIA",
+   "hybrid"
+  ],
+  "entities": [
+   "Infleqtion",
+   "NVIDIA"
+  ],
+  "importance": 3,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "hw-004",
+  "category": "hardware",
+  "title": "GPU decoder keeps pace with a superconducting qubit clock on a continuous stream, with NVIDIA NVQLink interconnect",
+  "source": "Alice & Bob",
+  "date": "2026-12",
+  "date_precision": "month",
+  "url": "https://alice-bob.com/blog/gpu-decoding-ldpc-cat-codes-nvidia-nvqlink/",
+  "summary_ko": "Alice & Bob이 NVQLink 기반 제어기–GPU 왕복 지연을 2.7마이크로초로 줄이고, LDPC-캣 코드를 라운드당 0.38~0.96마이크로초(물리 오류율 10⁻³, 최대 26 논리 큐비트)로 연속 디코딩했다고 밝혔다. 신드롬은 실제 칩이 아닌 시뮬레이션 데이터다.",
+  "summary_en": "Alice & Bob decoded continuous LDPC-cat code streams in 0.38–0.96 µs per round over NVQLink using simulated syndromes.",
+  "tags": [
+   "decoding",
+   "cat-qubits",
+   "GPU",
+   "NVQLink"
+  ],
+  "entities": [
+   "Alice & Bob",
+   "NVIDIA"
+  ],
+  "importance": 2,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "hw-005",
+  "category": "hardware",
   "title": "Directional codes: low-overhead qLDPC on a square grid",
   "source": "Riverlane",
   "date": "2026-11-26",
@@ -22,7 +117,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "hw-002",
+  "id": "hw-006",
   "category": "hardware",
   "title": "QuTech demonstrates a qubit based on Majorana quasiparticles",
   "source": "QuTech",
@@ -46,7 +141,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/61"
  },
  {
-  "id": "hw-003",
+  "id": "hw-007",
   "category": "hardware",
   "title": "Canadian Researchers Piece Together a Million-Qubit Quantum Chip",
   "source": "The Quantum Insider",
@@ -69,7 +164,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "hw-004",
+  "id": "hw-008",
   "category": "hardware",
   "title": "All-electronic geometric phase gate on Doppler-cooled trapped ions using an axial mode",
   "source": "arXiv (Univ. of Sussex · Universal Quantum)",
@@ -92,7 +187,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "hw-005",
+  "id": "hw-009",
   "category": "hardware",
   "title": "Testing quantum contextuality at scale on Google processors",
   "source": "Google Blog",
@@ -114,7 +209,7 @@
   "added": "2026-11-23"
  },
  {
-  "id": "hw-006",
+  "id": "hw-010",
   "category": "hardware",
   "title": "Cultivating record-fidelity magic states with lattice surgery on publicly accessible IBM quantum computers",
   "source": "Q-CTRL Blog",
@@ -138,7 +233,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/56"
  },
  {
-  "id": "hw-007",
+  "id": "hw-011",
   "category": "hardware",
   "title": "QuEra Computing and Lawrence Berkeley National Laboratory Publish Nature Study of Quantum Dynamics on Up to 180 Qubits",
   "source": "PR Newswire (QuEra)",
@@ -162,7 +257,7 @@
   "added": "2026-11-23"
  },
  {
-  "id": "hw-008",
+  "id": "hw-012",
   "category": "hardware",
   "title": "Alice & Bob's Updated Roadmap Targets 200 Logical Qubits From 3,600 Physical Qubits by 2030",
   "source": "The Quantum Insider",
@@ -184,7 +279,7 @@
   "added": "2026-11-23"
  },
  {
-  "id": "hw-009",
+  "id": "hw-013",
   "category": "hardware",
   "title": "IBM, Fermilab, and NVIDIA Announce Plans for New Co-Design Platform to Accelerate the Development of Next-Generation, Modular Quantum Computers",
   "source": "IBM Newsroom",
@@ -208,7 +303,7 @@
   "added": "2026-11-23"
  },
  {
-  "id": "hw-010",
+  "id": "hw-014",
   "category": "hardware",
   "title": "IBM Quantum Nighthawk Demonstrates New Levels of Speed and Quality, with Plans to Scale Beyond 1,000 Qubits in 2027",
   "source": "IBM Newsroom",
@@ -235,7 +330,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/50"
  },
  {
-  "id": "hw-011",
+  "id": "hw-015",
   "category": "hardware",
   "title": "양자컴퓨터 개발 속도…큐비트 정보 유지시간 목표 조기 달성 (양자과학기술 플래그십 프로젝트 연례회의)",
   "source": "연합뉴스 / 과학기술정보통신부",
@@ -259,7 +354,7 @@
   "added": "2026-11-16"
  },
  {
-  "id": "hw-012",
+  "id": "hw-016",
   "category": "hardware",
   "title": "Reimei Powers Up to Help Japan Lead the Next Era of Discovery",
   "source": "Quantinuum Blog",
@@ -283,7 +378,7 @@
   "added": "2026-11-16"
  },
  {
-  "id": "hw-013",
+  "id": "hw-017",
   "category": "hardware",
   "title": "IBM Unveils Its Most Advanced Quantum Computer in Chicago",
   "source": "IBM Newsroom",
@@ -307,7 +402,7 @@
   "added": "2026-11-09"
  },
  {
-  "id": "hw-014",
+  "id": "hw-018",
   "category": "hardware",
   "title": "ORNL, IBM and AMD launch new co-design platform for quantum error correction",
   "source": "Oak Ridge National Laboratory",
@@ -332,7 +427,7 @@
   "added": "2026-11-09"
  },
  {
-  "id": "hw-015",
+  "id": "hw-019",
   "category": "hardware",
   "title": "Universal Quantum launches the iQPU, a chip designed to take quantum computers to scale",
   "source": "Universal Quantum",
@@ -356,7 +451,7 @@
   "added": "2026-11-09"
  },
  {
-  "id": "hw-016",
+  "id": "hw-020",
   "category": "hardware",
   "title": "Breakthrough at COMIQC: NVision Quantum succeeds in controlling molecular qubits",
   "source": "DLR Quantum Computing Initiative",
@@ -379,7 +474,7 @@
   "added": "2026-11-09"
  },
  {
-  "id": "hw-017",
+  "id": "hw-021",
   "category": "hardware",
   "title": "IQM demonstrates entanglement across complete 54-qubit processor",
   "source": "IQM",
@@ -401,7 +496,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "hw-018",
+  "id": "hw-022",
   "category": "hardware",
   "title": "A single-molecule spin–photon interface (Nature)",
   "source": "Nature / NVision",
@@ -422,7 +517,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "hw-019",
+  "id": "hw-023",
   "category": "hardware",
   "title": "PsiQuantum Unveils Optical Circuit Switch Technology Built on Advanced, Low-Loss Silicon Photonics Platform",
   "source": "PsiQuantum (Business Wire)",
@@ -444,7 +539,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "hw-020",
+  "id": "hw-024",
   "category": "hardware",
   "title": "Pasqal's neutral-atom processor uncovers quantum magnet behavior that theory did not predict",
   "source": "Pasqal",
@@ -467,7 +562,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "hw-021",
+  "id": "hw-025",
   "category": "hardware",
   "title": "Fast but accurate – a new speed record for quantum gates",
   "source": "Forschungszentrum Jülich",
@@ -491,7 +586,7 @@
   "added": "2026-10-26"
  },
  {
-  "id": "hw-022",
+  "id": "hw-026",
   "category": "hardware",
   "title": "Beating the break-even point with autonomous quantum error correction (Nature Physics)",
   "source": "Nature Physics / USTC",
@@ -515,7 +610,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "hw-023",
+  "id": "hw-027",
   "category": "hardware",
   "title": "Meter-scale quantum interconnects between large quantum processors (arXiv:2610.29986)",
   "source": "arXiv / IBM Research",
@@ -537,7 +632,7 @@
   "added": "2026-10-26"
  },
  {
-  "id": "hw-024",
+  "id": "hw-028",
   "category": "hardware",
   "title": "Alice & Bob shares first results from France's PROQCIMA quantum programme",
   "source": "Alice & Bob",
@@ -562,7 +657,7 @@
   "added": "2026-10-26"
  },
  {
-  "id": "hw-025",
+  "id": "hw-029",
   "category": "hardware",
   "title": "Quantinuum breaks error correction world record by 10x, validating path to fault tolerance",
   "source": "Quantinuum",
@@ -586,7 +681,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/37"
  },
  {
-  "id": "hw-026",
+  "id": "hw-030",
   "category": "hardware",
   "title": "Bringing the magic: Google breaks open a bottleneck in quantum computing",
   "source": "Google (blog.google)",
@@ -609,7 +704,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/14"
  },
  {
-  "id": "hw-027",
+  "id": "hw-031",
   "category": "hardware",
   "title": "A path toward larger quantum processors (simultaneous high-fidelity single-qubit gates in a spin qubit array)",
   "source": "RIKEN / Nature Physics",
@@ -631,7 +726,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-028",
+  "id": "hw-032",
   "category": "hardware",
   "title": "Quantum network entangles several atoms of different elements",
   "source": "University of Oxford (Physics)",
@@ -653,7 +748,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-029",
+  "id": "hw-033",
   "category": "hardware",
   "title": "ORCA Computing launches PT-3, the first quantum computer built for commercial quantum advantage",
   "source": "ORCA Computing",
@@ -677,7 +772,7 @@
   "added": "2026-10-19"
  },
  {
-  "id": "hw-030",
+  "id": "hw-034",
   "category": "hardware",
   "title": "IonQ Achieves Record 1 kHz Quantum Interconnect Speed",
   "source": "IonQ",
@@ -700,7 +795,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-031",
+  "id": "hw-035",
   "category": "hardware",
   "title": "Measuring higher-order bulk topology in a programmable quantum simulator (arXiv:2610.16046)",
   "source": "arXiv / D-Wave",
@@ -722,7 +817,7 @@
   "added": "2026-10-19"
  },
  {
-  "id": "hw-032",
+  "id": "hw-036",
   "category": "hardware",
   "title": "Infleqtion Achieves 30 Entangled Logical Qubits on Its Sqale Quantum Computer",
   "source": "Infleqtion IR",
@@ -742,7 +837,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-033",
+  "id": "hw-037",
   "category": "hardware",
   "title": "Breakeven demonstration of quantum low-density parity-check codes (arXiv:2606.06455)",
   "source": "arXiv / IonQ",
@@ -764,7 +859,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-034",
+  "id": "hw-038",
   "category": "hardware",
   "title": "IonQ Launches Superion Product Line (Superion 256)",
   "source": "IonQ",
@@ -785,7 +880,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-035",
+  "id": "hw-039",
   "category": "hardware",
   "title": "Experimental validation of a compact fault-tolerant architecture for trapped ions (C4-Helix, arXiv:2609.03194)",
   "source": "arXiv / Quantinuum",
@@ -807,7 +902,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-036",
+  "id": "hw-040",
   "category": "hardware",
   "title": "IBM Quantum Nighthawk r2—more circuits, faster",
   "source": "IBM Quantum Blog",
@@ -828,7 +923,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-037",
+  "id": "hw-041",
   "category": "hardware",
   "title": "Xanadu Charts Path to Over 1,000 Logical Qubits by 2031",
   "source": "Xanadu IR",
@@ -848,7 +943,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-038",
+  "id": "hw-042",
   "category": "hardware",
   "title": "IBM and The University of Chicago Demonstrate Quantum Advantage on Logical Circuits",
   "source": "IBM Newsroom",
@@ -871,7 +966,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/15"
  },
  {
-  "id": "hw-039",
+  "id": "hw-043",
   "category": "hardware",
   "title": "PsiQuantum has a plan to make a massive quantum computer out of light",
   "source": "MIT Technology Review",
@@ -891,7 +986,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-040",
+  "id": "hw-044",
   "category": "hardware",
   "title": "Pasqal Inaugurates Italy's First Neutral-Atom Quantum Computer (SOL)",
   "source": "Pasqal",
@@ -914,7 +1009,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-041",
+  "id": "hw-045",
   "category": "hardware",
   "title": "Alice & Bob Unveils First Quantum System Available for Research Partners (Helium)",
   "source": "The Quantum Insider",
@@ -935,7 +1030,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-042",
+  "id": "hw-046",
   "category": "hardware",
   "title": "Improved quantum processor logical error rates via correction and detection",
   "source": "Nature",
@@ -957,7 +1052,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-043",
+  "id": "hw-047",
   "category": "hardware",
   "title": "Microsoft reveals new quantum chip made with AI (Majorana 2)",
   "source": "Reuters",
@@ -977,7 +1072,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-044",
+  "id": "hw-048",
   "category": "hardware",
   "title": "Defect-Free 1024-Atom Registers: Scaling to 1000 Qubits",
   "source": "Pasqal",
@@ -997,7 +1092,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-045",
+  "id": "hw-049",
   "category": "hardware",
   "title": "Rigetti Announces General Availability of 108-Qubit System (Cepheus-1-108Q)",
   "source": "Rigetti IR",
@@ -1018,7 +1113,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-046",
+  "id": "hw-050",
   "category": "hardware",
   "title": "Building superconducting and neutral atom quantum computers",
   "source": "Google (blog.google)",
@@ -1039,7 +1134,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-047",
+  "id": "hw-051",
   "category": "hardware",
   "title": "IBM Quantum Roadmap 2026 (updated March 2026)",
   "source": "IBM",
@@ -1059,7 +1154,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-048",
+  "id": "hw-052",
   "category": "hardware",
   "title": "Computing with many encoded logical qubits beyond break-even (arXiv:2602.22211)",
   "source": "arXiv / Quantinuum",
@@ -1080,7 +1175,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-049",
+  "id": "hw-053",
   "category": "hardware",
   "title": "Neutral Atom Quantum Computing: 2026's Big Leap",
   "source": "IEEE Spectrum",
@@ -1104,7 +1199,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-050",
+  "id": "hw-054",
   "category": "hardware",
   "title": "IBM Delivers New Quantum Processors (Nighthawk, Loon), Software, and Algorithm Breakthroughs",
   "source": "IBM Newsroom",
@@ -1125,7 +1220,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-051",
+  "id": "hw-055",
   "category": "hardware",
   "title": "Quantinuum Announces Commercial Launch of Helios",
   "source": "Quantinuum",
@@ -1147,7 +1242,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-052",
+  "id": "hw-056",
   "category": "hardware",
   "title": "A verifiable quantum advantage (Quantum Echoes)",
   "source": "Google Research",
@@ -1170,7 +1265,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/16"
  },
  {
-  "id": "hw-053",
+  "id": "hw-057",
   "category": "hardware",
   "title": "IonQ Achieves Landmark Result, Setting New World Record in Quantum Computing Performance (99.99% 2Q fidelity)",
   "source": "IonQ",
@@ -1191,7 +1286,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-054",
+  "id": "hw-058",
   "category": "hardware",
   "title": "Nobel Prize in Physics 2025 (macroscopic quantum tunnelling in circuits)",
   "source": "NobelPrize.org",
@@ -1212,7 +1307,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-055",
+  "id": "hw-059",
   "category": "hardware",
   "title": "Continuous operation of a coherent 3,000-qubit system",
   "source": "Nature (Harvard/MIT)",
@@ -1235,7 +1330,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "hw-056",
+  "id": "hw-060",
   "category": "hardware",
   "title": "Caltech Team Sets Record with 6,100-Qubit Array",
   "source": "Caltech",
@@ -1258,6 +1353,228 @@
  {
   "id": "mk-001",
   "category": "market",
+  "title": "UK Government Selects Infleqtion to Advance Utility Scale Quantum Computing as Part of Flagship ProQure Programme",
+  "source": "Infleqtion",
+  "date": "2026-12-06",
+  "date_precision": "day",
+  "url": "https://infleqtion.com/newsroom/announcements/uk-selects-infleqtion-for-proqure-quantum-computing/",
+  "summary_ko": "Infleqtion이 ProQure 1단계 계약 1,400만 파운드를 받아 영국에서 물리 큐비트 1,000개 규모의 차세대 Sqale 중성원자 양자컴퓨터를 구축한다. 이중 원자종 방식으로 더 빠른 오류정정을 시도한다.",
+  "summary_en": "Infleqtion received a £14M ProQure Phase 1 contract to build a 1,000-physical-qubit dual-species Sqale system in the UK.",
+  "tags": [
+   "UK",
+   "neutral-atom",
+   "government"
+  ],
+  "entities": [
+   "Infleqtion"
+  ],
+  "importance": 2,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "mk-002",
+  "category": "market",
+  "title": "Britain's quantum pioneers backed to kickstart new era of reindustrialisation (ProQure Phase 1)",
+  "source": "GOV.UK (DSIT)",
+  "date": "2026-12-05",
+  "date_precision": "day",
+  "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+  "summary_ko": "영국 정부가 ProQure 프로그램 1단계로 영국 기반 11개 기업에 1억 4천만 파운드 이상을 배정해 차세대 양자컴퓨터 기술·설계·제조 공정 확대와 독립 평가 테스트베드 구축을 지원한다. Aegiq(광자), Quantum Motion(실리콘), ORCA(슈퍼컴 연계) 등이 포함됐다. 2030년 이후 대형 시스템 공공조달은 최대 10억 파운드로 뒷받침된다는 보도가 있다.",
+  "summary_en": "The UK awarded over £140M to eleven UK-based firms in Phase 1 of its ProQure quantum computing programme.",
+  "tags": [
+   "UK",
+   "government",
+   "procurement",
+   "funding"
+  ],
+  "entities": [
+   "UK DSIT",
+   "UKRI",
+   "NQCC"
+  ],
+  "importance": 4,
+  "added": "2026-12-07",
+  "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/67"
+ },
+ {
+  "id": "mk-003",
+  "category": "market",
+  "title": "2027년도「국산양자컴퓨터 그랜드 제조 챌린지」사업 신규과제 공모",
+  "source": "과학기술정보통신부",
+  "date": "2026-12-04",
+  "date_precision": "day",
+  "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=100&mId=311&mPid=121&nttSeqNo=3186918&sCode=user",
+  "summary_ko": "과기정통부가 '국산 양자컴퓨터 그랜드 제조 챌린지' 신규과제를 공모했다(공고 제2026-1137호). 연구기간은 2027년 1월~2029년 12월(3년), 총 연구비 427.875억원 내외, 5개 과제 내외를 경쟁형으로 선정한다. 지난주 보도된 '국가대표 양자컴' 선정 계획의 공식 공고다.",
+  "summary_en": "Korea's MSIT opened its Domestic Quantum Computer Grand Manufacturing Challenge call: ~KRW 42.8B over 2027–2029 for about five projects.",
+  "tags": [
+   "Korea",
+   "government",
+   "funding"
+  ],
+  "entities": [
+   "MSIT",
+   "NRF"
+  ],
+  "importance": 3,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "mk-004",
+  "category": "market",
+  "title": "planqc raises Series B led by Scaleup Europe Fund to scale neutral-atom quantum computers",
+  "source": "Tech.eu",
+  "date": "2026-12-03",
+  "date_precision": "day",
+  "url": "https://tech.eu/2026/12/03/planqc-raises-series-b-led-by-scaleup-europe-fund-to-scale-neutral-atom-quantum-computers",
+  "summary_ko": "독일 중성원자 기업 planqc가 Scaleup Europe Fund(EQT 운용)·Artal Group·Firgun Ventures 공동 주도로 시리즈 B 1차 마감을 발표했다. 금액은 비공개이며 전체 라운드는 2027년 상반기 마감 예정이다.",
+  "summary_en": "planqc announced the first close of its Series B co-led by the Scaleup Europe Fund, Artal and Firgun; amount undisclosed.",
+  "tags": [
+   "funding",
+   "neutral-atom",
+   "Europe"
+  ],
+  "entities": [
+   "planqc",
+   "Scaleup Europe Fund"
+  ],
+  "importance": 2,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "mk-005",
+  "category": "market",
+  "title": "Atom Computing Expands Boulder Presence to Accelerate the Commercialization of Utility-Scale Quantum Computing",
+  "source": "Business Wire",
+  "date": "2026-12-03",
+  "date_precision": "day",
+  "url": "https://www.businesswire.com/news/home/20261203571641/en/Atom-Computing-Expands-Boulder-Presence-to-Accelerate-the-Commercialization-of-Utility-Scale-Quantum-Computing",
+  "summary_ko": "Atom Computing이 볼더 Flatiron Park 등에 약 7만 3천 제곱피트를 임차해 향후 5년간 볼더 사업에 약 2억 달러를 투입하고 200개 이상 일자리를 만들 계획이라고 밝혔다.",
+  "summary_en": "Atom Computing is expanding in Boulder with ~73,000 sq ft of new space, projecting ~$200M over five years and 200+ jobs.",
+  "tags": [
+   "neutral-atom",
+   "manufacturing",
+   "US"
+  ],
+  "entities": [
+   "Atom Computing"
+  ],
+  "importance": 2,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "mk-006",
+  "category": "market",
+  "title": "콴델라, 1900억원 투자 유치…한국 등 양자컴퓨터 공급 확대",
+  "source": "전자신문",
+  "date": "2026-12-02",
+  "date_precision": "day",
+  "url": "https://www.etnews.com/20261202000284",
+  "summary_ko": "프랑스 광자 양자컴퓨팅 기업 콴델라가 1억 3천만 유로(약 1,915억원)를 유치했다. 2028년 오류정정 프로토타입, 2029년 내결함성 연산, 2033년 실용급 양자컴퓨터를 목표로 하며, 뮌헨 클린룸 신설·파리사클레 공정 3배 확장으로 부품 생산을 연간 수천 개에서 수백만 개로 늘릴 계획이다. 지금까지 5대를 공급했고 서울시·서울대와의 협력을 바탕으로 한국 등 아시아 공급을 확대한다.",
+  "summary_en": "Quandela raised €130M to pursue error-corrected photonic prototypes by 2028 and scale component manufacturing, expanding supply including Korea.",
+  "tags": [
+   "funding",
+   "photonic",
+   "Korea",
+   "manufacturing"
+  ],
+  "entities": [
+   "Quandela"
+  ],
+  "importance": 4,
+  "added": "2026-12-07",
+  "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/68"
+ },
+ {
+  "id": "mk-007",
+  "category": "market",
+  "title": "IonQ Selected for UK ProQure Program to Build 256-Qubit System",
+  "source": "IonQ",
+  "date": "2026-12",
+  "date_precision": "month",
+  "url": "https://www.ionq.com/news/ionq-selected-for-uks-proqure-national-quantum-computing-programme-becomes-only-company-with-validation-from-multiple-uk-and-u-s-national-quantum-programs",
+  "summary_ko": "IonQ가 ProQure 1단계에서 24개월간 1,290만 파운드를 받아 옥스퍼드에서 256큐비트 이온트랩 시스템 OCTET을 설계·구축하고 국립양자컴퓨팅센터(NQCC)에서 운영한다.",
+  "summary_en": "IonQ won £12.9M under ProQure Phase 1 to build a 256-qubit OCTET system in Oxford for the NQCC.",
+  "tags": [
+   "UK",
+   "trapped-ion",
+   "government"
+  ],
+  "entities": [
+   "IonQ",
+   "NQCC"
+  ],
+  "importance": 3,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "mk-008",
+  "category": "market",
+  "title": "IQM to deploy Türkiye's largest quantum computer as the country builds its quantum capabilities",
+  "source": "IQM",
+  "date": "2026-12",
+  "date_precision": "month",
+  "url": "https://iqm.tech/press-releases/iqm-to-deploy-turkiyes-largest-quantum-computer-as-the-country-builds-its-quantum-capabilities/",
+  "summary_ko": "튀르키예 TÜBİTAK이 IQM의 54큐비트 초전도 시스템 Radiance R3를 온프레미스로 도입한다. 튀르키예 최대 양자컴퓨터가 되며 2027년 가동 예정이다.",
+  "summary_en": "TÜBİTAK will acquire a 54-qubit IQM Radiance R3, Türkiye's largest quantum computer, for commissioning in 2027.",
+  "tags": [
+   "superconducting",
+   "government",
+   "Europe"
+  ],
+  "entities": [
+   "IQM",
+   "TÜBİTAK"
+  ],
+  "importance": 2,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "mk-009",
+  "category": "market",
+  "title": "Rigetti announces $15M investment in Riverlane to accelerate quantum error correction R&D",
+  "source": "Rigetti Computing",
+  "date": "2026-11-30",
+  "date_precision": "day",
+  "url": "https://www.rigetti.com/news/rigetti-announces-15m-investment-in-riverlane-to-accelerate-quantum-error-correction-r-d",
+  "summary_ko": "리게티가 Riverlane의 1.4억 달러 시리즈 D에 1,500만 달러를 투자해 소수 지분을 확보하고, Riverlane의 실시간 오류정정 시스템 Deltaflow를 자사 Cepheus-1-108Q에 통합한다.",
+  "summary_en": "Rigetti invested $15M in Riverlane's $140M Series D to integrate Deltaflow real-time QEC with its Cepheus-1-108Q system.",
+  "tags": [
+   "funding",
+   "error-correction",
+   "decoding"
+  ],
+  "entities": [
+   "Rigetti",
+   "Riverlane"
+  ],
+  "importance": 3,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "mk-010",
+  "category": "market",
+  "title": "SDT-아이온큐, 전략적 투자 추진…양자업계 초미 관심",
+  "source": "ZDNet Korea",
+  "date": "2026-11-30",
+  "date_precision": "day",
+  "url": "https://zdnet.co.kr/view/?no=20261127193423",
+  "summary_ko": "SDT와 IonQ가 전략적 투자 방안을 협의 중이라고 지디넷코리아가 업계를 인용해 보도했다. SDT는 구미에 IonQ 전용 양자 제조·시스템 통합 시설을 추진하며 2028년부터 실리콘 공극 기반 양자 메모리 모듈 상업 생산을 목표로 한다. 투자는 아직 협의 단계다.",
+  "summary_en": "ZDNet Korea reports SDT and IonQ are discussing a strategic investment tied to SDT's planned Gumi quantum manufacturing facility.",
+  "tags": [
+   "Korea",
+   "manufacturing",
+   "investment"
+  ],
+  "entities": [
+   "SDT",
+   "IonQ"
+  ],
+  "importance": 2,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "mk-011",
+  "category": "market",
   "title": "Equal1 Selected to Advance in EIC STEP Scale Up Program for Potential Equity Investment of up to €30 Million",
   "source": "Equal1",
   "date": "2026-11-27",
@@ -1278,7 +1595,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "mk-002",
+  "id": "mk-012",
   "category": "market",
   "title": "'국가대표 양자컴' 만들 기업 뽑는다… 3년 내 2대 개발 추진",
   "source": "한국일보",
@@ -1300,7 +1617,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "mk-003",
+  "id": "mk-013",
   "category": "market",
   "title": "SAP and planqc: Quantum Computing in Business Processes",
   "source": "SAP News Center",
@@ -1323,7 +1640,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "mk-004",
+  "id": "mk-014",
   "category": "market",
   "title": "Standard Chartered expands quantum computing research programme following successful research phase",
   "source": "Standard Chartered",
@@ -1347,7 +1664,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "mk-005",
+  "id": "mk-015",
   "category": "market",
   "title": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security",
   "source": "European Commission (Digital Strategy)",
@@ -1371,7 +1688,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/58"
  },
  {
-  "id": "mk-006",
+  "id": "mk-016",
   "category": "market",
   "title": "IQM to Deploy 54-Qubit Quantum Computer at South Korean Data Centre",
   "source": "The Quantum Insider (IQM press release)",
@@ -1394,7 +1711,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "mk-007",
+  "id": "mk-017",
   "category": "market",
   "title": "Atomqubic secures over 100 million yuan angel round led by Legend Star",
   "source": "36Kr",
@@ -1417,7 +1734,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "mk-008",
+  "id": "mk-018",
   "category": "market",
   "title": "Department of Commerce Announces Finalization of CHIPS R&D Award with Diraq",
   "source": "NIST",
@@ -1440,7 +1757,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "mk-009",
+  "id": "mk-019",
   "category": "market",
   "title": "QuEra Computing Joins Harvard-Led, $12 Million DOE Project to Design AI-Driven Error Correction",
   "source": "QuEra Computing",
@@ -1465,7 +1782,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "mk-010",
+  "id": "mk-020",
   "category": "market",
   "title": "Quantum eMotion Closes Plurilock Acquisition",
   "source": "Quantum eMotion",
@@ -1487,7 +1804,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "mk-011",
+  "id": "mk-021",
   "category": "market",
   "title": "ARQUE Systems launches €35m Q-STAR.NRW initiative to develop and integrate 200 qubit quantum computer",
   "source": "DCD",
@@ -1510,7 +1827,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "mk-012",
+  "id": "mk-022",
   "category": "market",
   "title": "planqc Expands into the UK with New Cambridge Site",
   "source": "planqc",
@@ -1532,7 +1849,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "mk-013",
+  "id": "mk-023",
   "category": "market",
   "title": "양자과학기술 및 양자산업 육성에 관한 법률 일부개정법률(제21649호) 시행 — 양자보안체계 전환 의무·양자AI·공급망·우선구매",
   "source": "법제처 국가법령정보센터",
@@ -1557,7 +1874,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/54"
  },
  {
-  "id": "mk-014",
+  "id": "mk-024",
   "category": "market",
   "title": "SEALSQ Signs a LOI to Acquire QuintessenceLabs, with the Objective of Creating a World Leader in the Vertical Quantum Security Stack",
   "source": "SEALSQ",
@@ -1579,7 +1896,7 @@
   "added": "2026-11-23"
  },
  {
-  "id": "mk-015",
+  "id": "mk-025",
   "category": "market",
   "title": "Qluster raises €4.7M to power the next generation of quantum computing",
   "source": "Tech.eu",
@@ -1603,7 +1920,7 @@
   "added": "2026-11-23"
  },
  {
-  "id": "mk-016",
+  "id": "mk-026",
   "category": "market",
   "title": "EU Quantum Act proposal delayed to Nov. 24",
   "source": "MLex",
@@ -1624,7 +1941,7 @@
   "added": "2026-11-23"
  },
  {
-  "id": "mk-017",
+  "id": "mk-027",
   "category": "market",
   "title": "Infleqtion Reports Third Quarter 2026 Record Revenue Results, Achieves 30-Logical-Qubit Milestone and Maintains Full-Year Revenue Guidance",
   "source": "Infleqtion IR",
@@ -1645,7 +1962,7 @@
   "added": "2026-11-23"
  },
  {
-  "id": "mk-018",
+  "id": "mk-028",
   "category": "market",
   "title": "Com apoio do MCTI, computadores quânticos chegam a João Pessoa e implementação do Ciquanta avança",
   "source": "MCTI (Brazil)",
@@ -1669,7 +1986,7 @@
   "added": "2026-11-23"
  },
  {
-  "id": "mk-019",
+  "id": "mk-029",
   "category": "market",
   "title": "DOE seeks input on partnerships for quantum computing testbeds",
   "source": "Nextgov/FCW",
@@ -1692,7 +2009,7 @@
   "added": "2026-11-23"
  },
  {
-  "id": "mk-020",
+  "id": "mk-030",
   "category": "market",
   "title": "Tri-University London Quantum Cluster awarded £12m to commercialise quantum technologies",
   "source": "King's College London",
@@ -1716,7 +2033,7 @@
   "added": "2026-11-23"
  },
  {
-  "id": "mk-021",
+  "id": "mk-031",
   "category": "market",
   "title": "Department of Commerce Announces Finalization of CHIPS R&D Award with Atom Computing Inc.",
   "source": "NIST (U.S. Department of Commerce)",
@@ -1740,7 +2057,7 @@
   "added": "2026-11-16"
  },
  {
-  "id": "mk-022",
+  "id": "mk-032",
   "category": "market",
   "title": "PsiQuantum and AMD Collaborate to Build the Computing Foundation for Utility-Scale Quantum Computing",
   "source": "Business Wire (PsiQuantum / AMD)",
@@ -1765,7 +2082,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/51"
  },
  {
-  "id": "mk-023",
+  "id": "mk-033",
   "category": "market",
   "title": "Q-CTRL Secures US$290 Million Series C Funding Led by Salesforce Ventures to Accelerate the Convergence of Quantum and AI",
   "source": "Q-CTRL",
@@ -1791,7 +2108,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/52"
  },
  {
-  "id": "mk-024",
+  "id": "mk-034",
   "category": "market",
   "title": "D-Wave Reports Third Quarter 2026 Results",
   "source": "D-Wave IR",
@@ -1816,7 +2133,7 @@
   "added": "2026-11-16"
  },
  {
-  "id": "mk-025",
+  "id": "mk-035",
   "category": "market",
   "title": "Rigetti Computing reports third quarter 2026 financial results",
   "source": "Rigetti Computing",
@@ -1839,7 +2156,7 @@
   "added": "2026-11-16"
  },
  {
-  "id": "mk-026",
+  "id": "mk-036",
   "category": "market",
   "title": "Commission on U.S. Quantum Primacy Releases Preliminary Report (Defining the American Quantum Era)",
   "source": "SCSP",
@@ -1862,7 +2179,7 @@
   "added": "2026-11-16"
  },
  {
-  "id": "mk-027",
+  "id": "mk-037",
   "category": "market",
   "title": "Draft EU Quantum Act Would Favor European Suppliers, Set Computing and Security Targets",
   "source": "The Quantum Insider",
@@ -1884,7 +2201,7 @@
   "added": "2026-11-16"
  },
  {
-  "id": "mk-028",
+  "id": "mk-038",
   "category": "market",
   "title": "IonQ and Carahsoft Partner to Bring Quantum Solutions to Public Sector",
   "source": "IonQ",
@@ -1906,7 +2223,7 @@
   "added": "2026-11-16"
  },
  {
-  "id": "mk-029",
+  "id": "mk-039",
   "category": "market",
   "title": "IonQ Announces Record 3Q26 Revenues and Raises FY2026 Guidance to $505 - $515 Million as Backlog Grows to $1.2 Billion",
   "source": "IonQ IR",
@@ -1932,7 +2249,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/45"
  },
  {
-  "id": "mk-030",
+  "id": "mk-040",
   "category": "market",
   "title": "Quantinuum Reports Third Quarter 2026 Results and Raises Full-Year Revenue Outlook",
   "source": "Quantinuum IR",
@@ -1954,7 +2271,7 @@
   "added": "2026-11-09"
  },
  {
-  "id": "mk-031",
+  "id": "mk-041",
   "category": "market",
   "title": "양자과학기술 및 양자산업 육성에 관한 법률 시행령 일부개정령안 입법예고 (제2026-1057호)",
   "source": "법제처 / 과학기술정보통신부",
@@ -1977,7 +2294,7 @@
   "added": "2026-11-09"
  },
  {
-  "id": "mk-032",
+  "id": "mk-042",
   "category": "market",
   "title": "IonQ Completes Acquisition of Elisity, Extending Quantum Security for Enterprises and Government",
   "source": "IonQ",
@@ -1999,7 +2316,7 @@
   "added": "2026-11-16"
  },
  {
-  "id": "mk-033",
+  "id": "mk-043",
   "category": "market",
   "title": "Quint Computing Secures €9.1 Million in Record First Funding Round for German Quantum Computing",
   "source": "Quint Computing",
@@ -2022,7 +2339,7 @@
   "added": "2026-11-09"
  },
  {
-  "id": "mk-034",
+  "id": "mk-044",
   "category": "market",
   "title": "LG CNS and D-Wave Announce Strategic Relationship to Advance Quantum Optimization Adoption in South Korea",
   "source": "D-Wave IR",
@@ -2045,7 +2362,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "mk-035",
+  "id": "mk-045",
   "category": "market",
   "title": "SkyWater Technology Launches OnRamp to Support the Next Generation of Quantum Innovators",
   "source": "SkyWater Technology",
@@ -2067,7 +2384,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "mk-036",
+  "id": "mk-046",
   "category": "market",
   "title": "IonQ Awarded $7.5 Million Follow-On Funding from AFRL to Advance Full-Stack Quantum Networking",
   "source": "IonQ IR",
@@ -2089,7 +2406,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "mk-037",
+  "id": "mk-047",
   "category": "market",
   "title": "Quantum Technology Roadmap for Space",
   "source": "GOV.UK (UK Space Agency / DSIT)",
@@ -2112,7 +2429,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "mk-038",
+  "id": "mk-048",
   "category": "market",
   "title": "Intel to Acquire Classiq to Create a Full-Stack Quantum Computing Company",
   "source": "Intel",
@@ -2136,7 +2453,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/39"
  },
  {
-  "id": "mk-039",
+  "id": "mk-049",
   "category": "market",
   "title": "Governor Hochul announces new study highlighting New York's position as national leader in quantum",
   "source": "New York State Governor",
@@ -2159,7 +2476,7 @@
   "added": "2026-10-26"
  },
  {
-  "id": "mk-040",
+  "id": "mk-050",
   "category": "market",
   "title": "Korean quantum firms explore supply chain opportunities with IonQ and IBM",
   "source": "머니투데이(MoneyToday)",
@@ -2183,7 +2500,7 @@
   "added": "2026-10-26"
  },
  {
-  "id": "mk-041",
+  "id": "mk-051",
   "category": "market",
   "title": "배경훈 부총리 \"양자 초기시장 마중물 역할…단계별 산업화 로드맵 마련\"",
   "source": "ZDNet Korea",
@@ -2204,7 +2521,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "mk-042",
+  "id": "mk-052",
   "category": "market",
   "title": "Anglo-Finnish Oxford University quantum spinout QuantrolOx raises €12M",
   "source": "Tech.eu",
@@ -2227,7 +2544,7 @@
   "added": "2026-10-26"
  },
  {
-  "id": "mk-043",
+  "id": "mk-053",
   "category": "market",
   "title": "국민성장펀드 지원 대상에 우주항공·양자 추가 (산업은행법 시행령 개정안 입법예고)",
   "source": "연합뉴스",
@@ -2249,7 +2566,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "mk-044",
+  "id": "mk-054",
   "category": "market",
   "title": "과기정통부, 개방형 양자 테스트베드 고도화 사업 착수 — KT·SK브로드밴드 컨소시엄",
   "source": "연합뉴스",
@@ -2274,7 +2591,7 @@
   "added": "2026-10-26"
  },
  {
-  "id": "mk-045",
+  "id": "mk-055",
   "category": "market",
   "title": "Xanadu secures up to $10 million in additional DARPA support",
   "source": "Xanadu",
@@ -2296,7 +2613,7 @@
   "added": "2026-10-26"
  },
  {
-  "id": "mk-046",
+  "id": "mk-056",
   "category": "market",
   "title": "IonQ Announces Pricing of $2.0 Billion Equity Offering",
   "source": "IonQ IR",
@@ -2318,7 +2635,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-047",
+  "id": "mk-057",
   "category": "market",
   "title": "QuTech coordinates European effort to build world's first full-stack quantum internet prototype",
   "source": "QuTech",
@@ -2341,7 +2658,7 @@
   "added": "2026-10-19"
  },
  {
-  "id": "mk-048",
+  "id": "mk-058",
   "category": "market",
   "title": "Quantum Computing Stocks Rebound After Dilution Scare",
   "source": "24/7 Wall St.",
@@ -2363,7 +2680,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-049",
+  "id": "mk-059",
   "category": "market",
   "title": "오큐티, 140억 투자 유치…오류내성 양자컴퓨터 개발 속도",
   "source": "이데일리",
@@ -2387,7 +2704,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-050",
+  "id": "mk-060",
   "category": "market",
   "title": "IonQ and the University of Cambridge Open the IonQ Quantum Innovation Centre at Cavendish Laboratory's Ray Dolby Centre",
   "source": "IonQ",
@@ -2410,7 +2727,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-051",
+  "id": "mk-061",
   "category": "market",
   "title": "D-Wave Delivers Italy's First Annealing Quantum Computer",
   "source": "D-Wave",
@@ -2433,7 +2750,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-052",
+  "id": "mk-062",
   "category": "market",
   "title": "Qilimanjaro Quantum Tech announces a nearly €20 million first close of its Series A, led by Indra Group",
   "source": "Qilimanjaro",
@@ -2456,7 +2773,7 @@
   "added": "2026-10-19"
  },
  {
-  "id": "mk-053",
+  "id": "mk-063",
   "category": "market",
   "title": "Mayor Mamdani Announces New NYU Quantum Fabrication Facility (QFab)",
   "source": "NYC Mayor's Office",
@@ -2478,7 +2795,7 @@
   "added": "2026-10-19"
  },
  {
-  "id": "mk-054",
+  "id": "mk-064",
   "category": "market",
   "title": "13개국 퀀텀개발그룹, 안전하고 신뢰할 수 있는 퀀텀 생태계 구축을 위한 협력 의지 다져",
   "source": "외교부 (대한민국 정책브리핑)",
@@ -2502,7 +2819,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-055",
+  "id": "mk-065",
   "category": "market",
   "title": "Quantum firms backed to keep railways running and cut waiting lists as UK harnesses potential of future tech",
   "source": "GOV.UK (DSIT/UKRI)",
@@ -2525,7 +2842,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-056",
+  "id": "mk-066",
   "category": "market",
   "title": "NVIDIA backs UK AI and quantum ecosystem (planned investment in Riverlane)",
   "source": "NVIDIA Blog",
@@ -2548,7 +2865,7 @@
   "added": "2026-10-26"
  },
  {
-  "id": "mk-057",
+  "id": "mk-067",
   "category": "market",
   "title": "IonQ to Acquire Elisity for $1.3B to Advance Quantum Security",
   "source": "IonQ",
@@ -2569,7 +2886,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-058",
+  "id": "mk-068",
   "category": "market",
   "title": "Four more teams enter Quantum Benchmarking Initiative's final stage",
   "source": "DARPA",
@@ -2596,7 +2913,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-059",
+  "id": "mk-069",
   "category": "market",
   "title": "Universal Quantum raises over $100m Series A",
   "source": "Universal Quantum",
@@ -2618,7 +2935,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-060",
+  "id": "mk-070",
   "category": "market",
   "title": "Oratomic Raises $775 Million in Total Funding to Build Utility-Scale Fault-Tolerant Quantum Computers",
   "source": "Oratomic",
@@ -2644,7 +2961,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/25"
  },
  {
-  "id": "mk-061",
+  "id": "mk-071",
   "category": "market",
   "title": "과기정통부, 양자 기술 사업화 간담회 개최",
   "source": "전자신문",
@@ -2667,7 +2984,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-062",
+  "id": "mk-072",
   "category": "market",
   "title": "IonQ Superion 256 to Power NVIDIA Quantum Research Center",
   "source": "IonQ",
@@ -2689,7 +3006,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-063",
+  "id": "mk-073",
   "category": "market",
   "title": "D-Wave 8-K: CHIPS award finalized, shares issued to Commerce",
   "source": "SEC (D-Wave)",
@@ -2711,7 +3028,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-064",
+  "id": "mk-074",
   "category": "market",
   "title": "슈퍼컴 6호기+아이온큐 양자컴퓨터, 내년 상반기 서비스",
   "source": "ZDNet Korea",
@@ -2733,7 +3050,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-065",
+  "id": "mk-075",
   "category": "market",
   "title": "서울·전남광주·부울경에 양자클러스터…산업 생태계 조성",
   "source": "연합뉴스",
@@ -2755,7 +3072,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/19"
  },
  {
-  "id": "mk-066",
+  "id": "mk-076",
   "category": "market",
   "title": "DOE Launches Competition to Accelerate Development of World's First Fault-Tolerant Quantum Computer (Quantum Genesis Q)",
   "source": "U.S. Department of Energy",
@@ -2776,7 +3093,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-067",
+  "id": "mk-077",
   "category": "market",
   "title": "Pasqal and Bleichroeder Acquisition Corp. II Complete Business Combination",
   "source": "Pasqal",
@@ -2798,7 +3115,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-068",
+  "id": "mk-078",
   "category": "market",
   "title": "IonQ Announces Record Second Quarter 2026 Revenues, Growing 287% YoY",
   "source": "IonQ IR",
@@ -2818,7 +3135,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-069",
+  "id": "mk-079",
   "category": "market",
   "title": "IonQ Completes Acquisition of SkyWater Technology",
   "source": "IonQ",
@@ -2839,7 +3156,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-070",
+  "id": "mk-080",
   "category": "market",
   "title": "IBM CEO says quantum computing will have a 'measurable impact' on earnings by 2028 or 2029",
   "source": "CNBC",
@@ -2859,7 +3176,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-071",
+  "id": "mk-081",
   "category": "market",
   "title": "PsiQuantum's billion-dollar Brisbane project starts construction at new Moreton Bay site",
   "source": "Australian Financial Review",
@@ -2880,7 +3197,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-072",
+  "id": "mk-082",
   "category": "market",
   "title": "Atom Computing Raises More Than $300 Million",
   "source": "PR Newswire",
@@ -2902,7 +3219,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-073",
+  "id": "mk-083",
   "category": "market",
   "title": "Honeywell's Quantinuum valued at $17.63 billion as shares rise in Nasdaq debut",
   "source": "Reuters",
@@ -2924,7 +3241,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/18"
  },
  {
-  "id": "mk-074",
+  "id": "mk-084",
   "category": "market",
   "title": "OQC raises £260m in Europe's largest ever private quantum computing funding round",
   "source": "OQC",
@@ -2947,7 +3264,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-075",
+  "id": "mk-085",
   "category": "market",
   "title": "Quobly secures €115 million Series A",
   "source": "Quobly",
@@ -2970,7 +3287,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-076",
+  "id": "mk-086",
   "category": "market",
   "title": "IBM Commits More Than $10 Billion to Quantum Computing",
   "source": "IBM Newsroom",
@@ -2990,7 +3307,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-077",
+  "id": "mk-087",
   "category": "market",
   "title": "Department of Commerce Announces Letters of Intent With 9 Companies for $2 Billion",
   "source": "NIST",
@@ -3022,7 +3339,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/17"
  },
  {
-  "id": "mk-078",
+  "id": "mk-088",
   "category": "market",
   "title": "Algorithmiq Establishes Milan Headquarters and raises €18m",
   "source": "Algorithmiq",
@@ -3045,7 +3362,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-079",
+  "id": "mk-089",
   "category": "market",
   "title": "Quantum firms race to market as the industry sees 'inflection point'",
   "source": "CNBC",
@@ -3068,7 +3385,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-080",
+  "id": "mk-090",
   "category": "market",
   "title": "Xanadu Announces Closing of Business Combination with Crane Harbor",
   "source": "Xanadu IR",
@@ -3090,7 +3407,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-081",
+  "id": "mk-091",
   "category": "market",
   "title": "Horizon Quantum Goes Public via SPAC, Raises $120 Million",
   "source": "The Quantum Insider",
@@ -3111,7 +3428,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-082",
+  "id": "mk-092",
   "category": "market",
   "title": "Pasqal new financing of at least €340 million in anticipation of its public listing",
   "source": "Pasqal",
@@ -3132,7 +3449,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-083",
+  "id": "mk-093",
   "category": "market",
   "title": "KISTI Partners with NVIDIA and IonQ to Build a Leading 'Quantum–HPC Hybrid' Infrastructure",
   "source": "KISTI",
@@ -3155,7 +3472,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-084",
+  "id": "mk-094",
   "category": "market",
   "title": "Infleqtion Becomes First Neutral-Atom Quantum Company to Go Public",
   "source": "Infleqtion IR",
@@ -3177,7 +3494,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-085",
+  "id": "mk-095",
   "category": "market",
   "title": "Science ministry unveils road map for quantum industry",
   "source": "Yonhap News Agency",
@@ -3203,7 +3520,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/19"
  },
  {
-  "id": "mk-086",
+  "id": "mk-096",
   "category": "market",
   "title": "D-Wave Completes Acquisition of Quantum Circuits Inc.",
   "source": "D-Wave",
@@ -3225,7 +3542,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "mk-087",
+  "id": "mk-097",
   "category": "market",
   "title": "PsiQuantum valued at $7 billion in latest funding round, teams up with Nvidia",
   "source": "Reuters",
@@ -3250,6 +3567,278 @@
  {
   "id": "pq-001",
   "category": "pqc",
+  "title": "AI發 암호 위협에 빅테크 경고…정부 \"PQC전환 가이드라인 준비\"(종합)",
+  "source": "연합뉴스",
+  "date": "2026-12-04",
+  "date_precision": "day",
+  "url": "https://www.yna.co.kr/view/AKR20261204120551017",
+  "summary_ko": "미국발 경고 이후 과기정통부가 기존 PQC 전환 계획 이행을 서두르고 PQC 시범전환 성과 발표회와 민간 기업 전환 가이드라인을 준비 중이라고 밝혔다. 국내 전문가들 사이에서는 '당장 위협은 아니다'와 '국가 인프라 즉시 전환 착수' 의견이 엇갈렸다.",
+  "summary_en": "Korea's MSIT is preparing private-sector PQC migration guidelines after the US warnings; Korean experts are split on urgency.",
+  "tags": [
+   "Korea",
+   "policy",
+   "migration"
+  ],
+  "entities": [
+   "MSIT"
+  ],
+  "importance": 3,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "pq-002",
+  "category": "pqc",
+  "title": "NIST Statement on Implications of Recent Research on Cryptographic Security",
+  "source": "NIST",
+  "date": "2026-12-03",
+  "date_precision": "day",
+  "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+  "summary_ko": "NIST가 앤트로픽 연구 결과를 검토한 뒤 자체 PQC 표준의 안전성에 여전히 확신한다고 밝히면서도, 조직들이 PQC 전환을 공격적으로 앞당겨야 한다고 촉구했다. 양자 취약 알고리즘의 유효 기간 전망을 재평가해 더 공격적인 폐기 일정을 곧 발표하겠다고 예고했다(NIST IR 8547 후속).",
+  "summary_en": "NIST remains confident in its PQC standards but urged aggressive migration and will soon publish a more aggressive deprecation timeline for quantum-vulnerable algorithms.",
+  "tags": [
+   "NIST",
+   "deprecation",
+   "policy",
+   "AI"
+  ],
+  "entities": [
+   "NIST"
+  ],
+  "importance": 4,
+  "added": "2026-12-07",
+  "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/63"
+ },
+ {
+  "id": "pq-003",
+  "category": "pqc",
+  "title": "BSI rät zu zügigem und konsequentem Umstieg auf quantensichere Kryptografie",
+  "source": "BSI (독일)",
+  "date": "2026-12-03",
+  "date_precision": "day",
+  "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html",
+  "summary_ko": "독일 BSI가 최근 AI 성과를 검토한 뒤 기업·기관에 양자내성 암호로의 신속한 전환을 권고했다. 즉각적·광범위한 위협은 없다고 보면서도 AI가 기존 방식을 약화시킬 가능성을 배제할 수 없고, AI 진전에 따라 기존 전환 시한이 크게 단축될 수 있다고 밝혔다.",
+  "summary_en": "Germany's BSI urged a prompt switch to quantum-safe cryptography after reviewing recent AI findings, warning migration deadlines may shorten.",
+  "tags": [
+   "Germany",
+   "policy",
+   "AI"
+  ],
+  "entities": [
+   "BSI"
+  ],
+  "importance": 3,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "pq-004",
+  "category": "pqc",
+  "title": "Acting now on post-quantum cryptography",
+  "source": "ASD (cyber.gov.au)",
+  "date": "2026-12-03",
+  "date_precision": "day",
+  "url": "https://www.cyber.gov.au/blog/acting-now-on-post-quantum-cryptography",
+  "summary_ko": "호주 ASD가 미국 권고를 지지하며, 양자컴퓨터뿐 아니라 프런티어 AI의 암호 약점 발견 가능성도 전환을 서두를 이유라고 밝혔다. 2026년 말까지 정교화된 전환 계획을 갖추고 ML-KEM-1024·ML-DSA-87 지원과 하드웨어 신뢰 루트 PQC화를 요구했다.",
+  "summary_en": "Australia's ASD backed the US advisory, citing frontier AI as a new driver, and urged refined PQC transition plans by end-2026.",
+  "tags": [
+   "Australia",
+   "policy",
+   "AI"
+  ],
+  "entities": [
+   "ASD"
+  ],
+  "importance": 2,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "pq-005",
+  "category": "pqc",
+  "title": "NSA and Big Tech sound alarm over AI threat to encryption",
+  "source": "Reuters",
+  "date": "2026-12-03",
+  "date_precision": "day",
+  "url": "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+  "summary_ko": "NSA와 빅테크의 경고 직후 비트코인이 하루 새 약 14% 급락해 2024년 8월 이후 최저 수준(약 5만 달러대)을 기록하고 가상자산 시가총액이 2조 달러 아래로 떨어졌다. 다른 미국 기관들은 즉각적·광범위한 위협은 없다고 밝혔다.",
+  "summary_en": "Bitcoin fell nearly 14% to its lowest since August 2024 after NSA and big-tech PQC warnings.",
+  "tags": [
+   "crypto",
+   "bitcoin",
+   "market-reaction"
+  ],
+  "entities": [
+   "NSA"
+  ],
+  "importance": 3,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "pq-006",
+  "category": "pqc",
+  "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+  "source": "NSA",
+  "date": "2026-12-02",
+  "date_precision": "day",
+  "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+  "summary_ko": "NSA가 국가안보시스템(NSS) 운영자·공급사에 PQC 전환을 '즉시' 가속하라고 권고하고 'Immediate Actions to Push Toward Post-Quantum' 지침을 냈다. 프런티어 AI 기업들이 현재 쓰이는 일부 암호 시스템의 보안에 영향을 주는 발견을 정부에 책임 있게 공개했으며, 이것이 양자컴퓨터 우려와 함께 중대한 위협이라고 밝혔다. CNSA 2.0 우선 적용, 암호 자산 목록화, 펌웨어 서명·하드웨어 신뢰 루트의 양자내성화를 우선 과제로 제시했다.",
+  "summary_en": "NSA urged NSS owners and vendors to immediately accelerate PQC migration, citing frontier-AI disclosures affecting some cryptosystems in use alongside quantum threats.",
+  "tags": [
+   "NSA",
+   "CNSA-2.0",
+   "AI",
+   "policy",
+   "US"
+  ],
+  "entities": [
+   "NSA",
+   "CISA"
+  ],
+  "importance": 5,
+  "added": "2026-12-07",
+  "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/63"
+ },
+ {
+  "id": "pq-007",
+  "category": "pqc",
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "source": "OpenAI (Amazon·Anthropic·Apple·Cloudflare·Google·Meta·Microsoft·OpenAI·Oracle)",
+  "date": "2026-12-02",
+  "date_precision": "day",
+  "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+  "summary_ko": "아마존·앤트로픽·애플·클라우드플레어·구글·메타·마이크로소프트·오픈AI·오라클 9개사가 미국 정부 권고를 지지하며 NIST PQC 표준 알고리즘으로 가능한 한 빨리 전환하자는 공동 성명을 냈다.",
+  "summary_en": "Nine major tech firms jointly backed U.S. guidance to migrate to NIST PQC standards as soon as possible.",
+  "tags": [
+   "industry",
+   "policy",
+   "migration"
+  ],
+  "entities": [
+   "Amazon",
+   "Anthropic",
+   "Apple",
+   "Cloudflare",
+   "Google",
+   "Meta",
+   "Microsoft",
+   "OpenAI",
+   "Oracle"
+  ],
+  "importance": 4,
+  "added": "2026-12-07",
+  "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/63"
+ },
+ {
+  "id": "pq-008",
+  "category": "pqc",
+  "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+  "source": "NCSC (UK)",
+  "date": "2026-12-02",
+  "date_precision": "day",
+  "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+  "summary_ko": "영국 NCSC가 NSA 권고에 맞춰, 고가치 데이터·핵심 시스템 운영 조직은 최우선 조치를 2031년 1월 1일까지 마치는 기존 일정을 지켜야 한다고 강조하고 NCSC PQC TLS 프로파일 채택을 권했다.",
+  "summary_en": "UK NCSC urged organisations to meet its PQC timelines, completing top-priority actions by 1 January 2031.",
+  "tags": [
+   "UK",
+   "policy",
+   "migration"
+  ],
+  "entities": [
+   "NCSC"
+  ],
+  "importance": 3,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "pq-009",
+  "category": "pqc",
+  "title": "Cloudflare will be fully post-quantum in 2027",
+  "source": "Cloudflare Blog",
+  "date": "2026-12",
+  "date_precision": "month",
+  "url": "https://blog.cloudflare.com/project-quantum-leap/",
+  "summary_ko": "클라우드플레어가 전면 PQC 전환 목표를 2029년에서 2027년 말로 2년 앞당겼다. 2027년 1분기 Merkle Tree Certificate 발급, 2분기 PQ JWT·PQ TLS/SSH 지원, 연말까지 전 제품·내부 인프라 전환을 계획한다.",
+  "summary_en": "Cloudflare moved its full post-quantum migration target from 2029 to end-2027, starting with Merkle Tree Certificates in Q1 2027.",
+  "tags": [
+   "migration",
+   "TLS",
+   "certificates",
+   "industry"
+  ],
+  "entities": [
+   "Cloudflare"
+  ],
+  "importance": 3,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "pq-010",
+  "category": "pqc",
+  "title": "Exclusive: Bank of England urged lenders to upgrade quantum security as soon as possible",
+  "source": "Reuters (via Yahoo Finance)",
+  "date": "2026-12",
+  "date_precision": "month",
+  "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-bank-england-urged-lenders-161847028.html",
+  "summary_ko": "로이터 단독 보도에 따르면 영란은행이 12월 2일 첫 시스템 회복력 위원회(Systemic Resilience Council) 회의에서 은행들에 PQC 전환을 가능한 한 빨리 하라고 촉구했다. 기존 국가 로드맵(2028~2035)보다 당겨진 기대다.",
+  "summary_en": "Reuters reports the Bank of England urged lenders at its first Systemic Resilience Council meeting to adopt PQC as soon as possible.",
+  "tags": [
+   "finance",
+   "UK",
+   "regulation"
+  ],
+  "entities": [
+   "Bank of England"
+  ],
+  "importance": 3,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "pq-011",
+  "category": "pqc",
+  "title": "How ready is the Internet for the post-quantum transition?",
+  "source": "Censys",
+  "date": "2026-12",
+  "date_precision": "month",
+  "url": "https://censys.com/blog/how-ready-is-the-internet-for-the-post-quantum-transition/",
+  "summary_ko": "Censys 집계에 따르면 TLS 서비스 약 1억 3,395만 개 중 2,692만 개(20.1%)가 PQC 키 교환을 1개 이상 지원한다. 한국은 TLS 서비스 1,519만 개 중 35만 5,676개(2.3%)만 지원해 주요국 중 최저 수준이다.",
+  "summary_en": "Censys found 20.1% of ~134M TLS services support PQC key exchange; South Korea lags at 2.3%.",
+  "tags": [
+   "TLS",
+   "measurement",
+   "Korea"
+  ],
+  "entities": [
+   "Censys"
+  ],
+  "importance": 2,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "pq-012",
+  "category": "pqc",
+  "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+  "source": "CIRG (Cryptography Incident Review Group)",
+  "date": "2026-11-30",
+  "date_precision": "day",
+  "url": "https://cirg.org/statements/1/",
+  "summary_ko": "앤트로픽이 AI로 도출한 격자 암호 논문 4편(Lean 4 형식 증명 포함)을 공개했고, 핵심은 2의 거듭제곱 원분환 위 저랭크 모듈 격자(Module-LWE 일부 포함)에 대한 양자 준다항 시간 알고리즘이다. 21명으로 구성된 독립 검토단(CIRG)은 ML-KEM·ML-DSA 실제 파라미터에서는 기존 공격보다 훨씬 비싼 '은하적' 비용(최소 파라미터에서도 2^1000 양자 연산을 훨씬 넘음)이라 당장 위협은 아니라고 평가했다. 다만 구조 격자의 점근적 안전성 가정이 흔들렸고 향후 공격 개선 가능성이 있어, 비구조 격자 등 대안에 대한 관심이 커졌다.",
+  "summary_en": "Anthropic released AI-derived papers giving a galactic quasi-polynomial quantum algorithm for low-rank module lattices; reviewers say ML-KEM/ML-DSA are not practically affected.",
+  "tags": [
+   "lattice",
+   "ML-KEM",
+   "ML-DSA",
+   "AI",
+   "cryptanalysis"
+  ],
+  "entities": [
+   "Anthropic",
+   "CIRG"
+  ],
+  "importance": 5,
+  "added": "2026-12-07",
+  "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/64"
+ },
+ {
+  "id": "pq-013",
+  "category": "pqc",
   "title": "지큐티코리아, 글로벌 팁스 선정…양자암호통신 기술 개발에 50억원 확보",
   "source": "전자신문",
   "date": "2026-11-27",
@@ -3271,7 +3860,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "pq-002",
+  "id": "pq-014",
   "category": "pqc",
   "title": "Financial Policy Committee Record – November 2026",
   "source": "Bank of England",
@@ -3295,7 +3884,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "pq-003",
+  "id": "pq-015",
   "category": "pqc",
   "title": "[K양자, 산업화로]〈모빌리티〉판교 자율주행버스, 양자보안으로 주행정보 지킨다",
   "source": "전자신문",
@@ -3319,7 +3908,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "pq-004",
+  "id": "pq-016",
   "category": "pqc",
   "title": "PQAI #1: One hash to rule them all — Keccak-256 for Ethereum's post-quantum, post-AI era",
   "source": "Ethereum Foundation Blog",
@@ -3341,7 +3930,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "pq-005",
+  "id": "pq-017",
   "category": "pqc",
   "title": "Microsoft establishes Israeli team to prepare encryption systems for the quantum era",
   "source": "Calcalist (Ctech)",
@@ -3363,7 +3952,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "pq-006",
+  "id": "pq-018",
   "category": "pqc",
   "title": "Q.security Launches with $11.5M to Make Enterprise Cryptography Quantum-Safe",
   "source": "GlobeNewswire (Q.security)",
@@ -3386,7 +3975,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "pq-007",
+  "id": "pq-019",
   "category": "pqc",
   "title": "KT and LG Electronics Demonstrate Quantum Secure Direct Communication",
   "source": "The Quantum Insider",
@@ -3408,7 +3997,7 @@
   "added": "2026-11-23"
  },
  {
-  "id": "pq-008",
+  "id": "pq-020",
   "category": "pqc",
   "title": "Implications of Quantum Computing on Financial Markets — Final Report (FR/07/26)",
   "source": "IOSCO",
@@ -3432,7 +4021,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/55"
  },
  {
-  "id": "pq-009",
+  "id": "pq-021",
   "category": "pqc",
   "title": "SKB, 한국-싱가포르 해저케이블 구간 '양자 보안' 국제 시험망 구축 나선다",
   "source": "SK브로드밴드 뉴스룸",
@@ -3459,7 +4048,7 @@
   "added": "2026-11-23"
  },
  {
-  "id": "pq-010",
+  "id": "pq-022",
   "category": "pqc",
   "title": "AWS Site-to-Site VPN now supports post-quantum key exchanges",
   "source": "AWS",
@@ -3481,7 +4070,7 @@
   "added": "2026-11-23"
  },
  {
-  "id": "pq-011",
+  "id": "pq-023",
   "category": "pqc",
   "title": "Luxquanta collaborates in hybrid quantum-safe high-speed networking across 8,000 km connects US and Europe",
   "source": "Luxquanta",
@@ -3509,7 +4098,7 @@
   "added": "2026-11-23"
  },
  {
-  "id": "pq-012",
+  "id": "pq-024",
   "category": "pqc",
   "title": "GSA says post-quantum work on PIV cards shows new encryption can work on old tech",
   "source": "CyberScoop",
@@ -3531,7 +4120,7 @@
   "added": "2026-11-23"
  },
  {
-  "id": "pq-013",
+  "id": "pq-025",
   "category": "pqc",
   "title": "국정원, PQC 전환 목표 4년 당겼다...2031년 완료",
   "source": "ZDNet Korea",
@@ -3555,7 +4144,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/59"
  },
  {
-  "id": "pq-014",
+  "id": "pq-026",
   "category": "pqc",
   "title": "Malaysia only Asean country at highest tier for post-quantum cryptography readiness, says Zahid",
   "source": "The Star (Bernama)",
@@ -3578,7 +4167,7 @@
   "added": "2026-11-16"
  },
  {
-  "id": "pq-015",
+  "id": "pq-027",
   "category": "pqc",
   "title": "Introducing Strongpoint MPC: Post-Quantum MPC, Without the Compromises",
   "source": "Project Eleven",
@@ -3601,7 +4190,7 @@
   "added": "2026-11-16"
  },
  {
-  "id": "pq-016",
+  "id": "pq-028",
   "category": "pqc",
   "title": "한전KDN·한국퀀텀컴퓨팅, 전력·에너지 분야 양자기술 협약",
   "source": "양자신문",
@@ -3624,7 +4213,7 @@
   "added": "2026-11-16"
  },
  {
-  "id": "pq-017",
+  "id": "pq-029",
   "category": "pqc",
   "title": "An Ethlabs view on post-quantum and post-AI timelines: pqai27",
   "source": "Ethlabs (Ethereum Magicians)",
@@ -3647,7 +4236,7 @@
   "added": "2026-11-16"
  },
  {
-  "id": "pq-018",
+  "id": "pq-030",
   "category": "pqc",
   "title": "GSA Seeks Industry Input on Post-Quantum Cryptography Readiness",
   "source": "ExecutiveGov",
@@ -3669,7 +4258,7 @@
   "added": "2026-11-16"
  },
  {
-  "id": "pq-019",
+  "id": "pq-031",
   "category": "pqc",
   "title": "Preparing Azure App Service and Azure Functions TLS for post-quantum cryptography",
   "source": "Microsoft Azure App Service Blog",
@@ -3691,7 +4280,7 @@
   "added": "2026-11-16"
  },
  {
-  "id": "pq-020",
+  "id": "pq-032",
   "category": "pqc",
   "title": "Consultation Paper on Quantum-Safe Migration Guidance and Timelines for the Financial Sector (P019-2026)",
   "source": "Monetary Authority of Singapore",
@@ -3714,7 +4303,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/46"
  },
  {
-  "id": "pq-021",
+  "id": "pq-033",
   "category": "pqc",
   "title": "Post-Quantum Questions to Ask Your Vendors",
   "source": "CISA / NSA / ASD's ACSC",
@@ -3739,7 +4328,7 @@
   "added": "2026-11-09"
  },
  {
-  "id": "pq-022",
+  "id": "pq-034",
   "category": "pqc",
   "title": "€1M from Sovereign Tech Agency to Fuel Post-Quantum Readiness at Let's Encrypt",
   "source": "Let's Encrypt (ISRG)",
@@ -3764,7 +4353,7 @@
   "added": "2026-11-09"
  },
  {
-  "id": "pq-023",
+  "id": "pq-035",
   "category": "pqc",
   "title": "HKMA and HKUST launch PQC Toolkit to support banks' quantum preparedness",
   "source": "Hong Kong Monetary Authority",
@@ -3787,7 +4376,7 @@
   "added": "2026-11-09"
  },
  {
-  "id": "pq-024",
+  "id": "pq-036",
   "category": "pqc",
   "title": "How Many Keys Must a Quantum Computer Break to Take Over a Blockchain? A Quantum Nakamoto Coefficient for Fifteen Proof-of-Stake Networks",
   "source": "arXiv",
@@ -3806,7 +4395,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "pq-025",
+  "id": "pq-037",
   "category": "pqc",
   "title": "Alice & Bob sets record low for quantum resources required to break internet encryption",
   "source": "Alice & Bob",
@@ -3831,7 +4420,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/41"
  },
  {
-  "id": "pq-026",
+  "id": "pq-038",
   "category": "pqc",
   "title": "IDEMIA Secure Transactions enables banks to prepare cards for the quantum era with industry-first certification",
   "source": "IDEMIA",
@@ -3854,7 +4443,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "pq-027",
+  "id": "pq-039",
   "category": "pqc",
   "title": "Subexponential-time elliptic curve discrete logarithms",
   "source": "ellipticnews (Steven Galbraith)",
@@ -3877,7 +4466,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "pq-028",
+  "id": "pq-040",
   "category": "pqc",
   "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards (NIST IR 8547 final)",
   "source": "NIST",
@@ -3901,7 +4490,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/40"
  },
  {
-  "id": "pq-029",
+  "id": "pq-041",
   "category": "pqc",
   "title": "What's new: IBM Quantum Safe enables confident post-quantum cryptography migration",
   "source": "IBM",
@@ -3922,7 +4511,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "pq-030",
+  "id": "pq-042",
   "category": "pqc",
   "title": "AWS KMS now supports ML-KEM post-quantum key encapsulation",
   "source": "AWS",
@@ -3943,7 +4532,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "pq-031",
+  "id": "pq-043",
   "category": "pqc",
   "title": "IST, 군통신 SIM에 양자내성암호 얹는다",
   "source": "ZDNet Korea",
@@ -3969,7 +4558,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "pq-032",
+  "id": "pq-044",
   "category": "pqc",
   "title": "SEALSQ Announces Intent to Acquire Capacity and Operational Services Associated with 12 WISeSat.Space Satellites for QSOC",
   "source": "SEALSQ",
@@ -3991,7 +4580,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "pq-033",
+  "id": "pq-045",
   "category": "pqc",
   "title": "Bringing post-quantum cryptography to geographically fenced key management",
   "source": "Cloudflare Blog",
@@ -4013,7 +4602,7 @@
   "added": "2026-10-26"
  },
  {
-  "id": "pq-034",
+  "id": "pq-046",
   "category": "pqc",
   "title": "Pinnacle 1.2: order-of-magnitude lower spacetime cost and RSA-2048 with ~48k-72k qubits",
   "source": "Iceberg Quantum",
@@ -4035,7 +4624,7 @@
   "added": "2026-10-26"
  },
  {
-  "id": "pq-035",
+  "id": "pq-047",
   "category": "pqc",
   "title": "11th UK-Singapore Financial Dialogue October 2026: Joint Statement",
   "source": "GOV.UK (HM Treasury)",
@@ -4060,7 +4649,7 @@
   "added": "2026-10-26"
  },
  {
-  "id": "pq-036",
+  "id": "pq-048",
   "category": "pqc",
   "title": "97% of Mobile Apps Show No Quantum-Safe Encryption, NowSecure Analysis of More Than 136,000 Apps Finds",
   "source": "NowSecure",
@@ -4081,7 +4670,7 @@
   "added": "2026-10-26"
  },
  {
-  "id": "pq-037",
+  "id": "pq-049",
   "category": "pqc",
   "title": "Post-quantum updates to our TLS guidance",
   "source": "NCSC (UK)",
@@ -4105,7 +4694,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/24"
  },
  {
-  "id": "pq-038",
+  "id": "pq-050",
   "category": "pqc",
   "title": "Palm Beach State College announces launch of first segment of the nation's first statewide quantum-safe network",
   "source": "Palm Beach State College",
@@ -4128,7 +4717,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "pq-039",
+  "id": "pq-051",
   "category": "pqc",
   "title": "Advisory on Quantum-Safe Migration for Organisations",
   "source": "Cyber Security Agency of Singapore",
@@ -4150,7 +4739,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/24"
  },
  {
-  "id": "pq-040",
+  "id": "pq-052",
   "category": "pqc",
   "title": "'Q-데이 임박'에 양자내성 전환 속도전…MS \"현실적 판단 필요한 때\"",
   "source": "디지털데일리",
@@ -4174,7 +4763,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-041",
+  "id": "pq-053",
   "category": "pqc",
   "title": "Working Together on Bitcoin's Post-Quantum Readiness",
   "source": "Coinbase",
@@ -4195,7 +4784,7 @@
   "added": "2026-10-19"
  },
  {
-  "id": "pq-042",
+  "id": "pq-054",
   "category": "pqc",
   "title": "Researchers Build First Working Post-Quantum Defense for Bitcoin's Lightning Network (PQLN)",
   "source": "Bitcoin Magazine",
@@ -4217,7 +4806,7 @@
   "added": "2026-10-19"
  },
  {
-  "id": "pq-043",
+  "id": "pq-055",
   "category": "pqc",
   "title": "Umstellung auf Post-Quanten-Kryptografie: Leitlinie zur nationalen Umsetzung der EU-Roadmap veröffentlicht",
   "source": "BSI (독일 연방정보보안청)",
@@ -4242,7 +4831,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/24"
  },
  {
-  "id": "pq-044",
+  "id": "pq-056",
   "category": "pqc",
   "title": "SEALSQ Unveils VaultIC409, a Quantum-Ready Secure Element",
   "source": "SEALSQ",
@@ -4264,7 +4853,7 @@
   "added": "2026-10-19"
  },
  {
-  "id": "pq-045",
+  "id": "pq-057",
   "category": "pqc",
   "title": "Post-quantum authentication: Why organizations should start testing certificate ecosystems now",
   "source": "Microsoft Security Blog",
@@ -4288,7 +4877,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-046",
+  "id": "pq-058",
   "category": "pqc",
   "title": "Europol urges early action to protect cryptocurrencies and sensitive data from quantum threats",
   "source": "Europol",
@@ -4309,7 +4898,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-047",
+  "id": "pq-059",
   "category": "pqc",
   "title": "NSA's 2027 PQC gate for national-security systems (CNSA 2.0)",
   "source": "QuantaKrypto",
@@ -4331,7 +4920,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-048",
+  "id": "pq-060",
   "category": "pqc",
   "title": "Post-Quantum Encryption Worldwide (Cloudflare Radar)",
   "source": "Cloudflare Radar",
@@ -4352,7 +4941,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-049",
+  "id": "pq-061",
   "category": "pqc",
   "title": "양자내성암호 전환, 내년부터 공공 사이버보안 실태 평가에 반영 (국정원 PQC 전환 종합 추진계획)",
   "source": "ZDNet Korea",
@@ -4375,7 +4964,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/22"
  },
  {
-  "id": "pq-050",
+  "id": "pq-062",
   "category": "pqc",
   "title": "EF Protocol: Current and Emerging Priorities",
   "source": "Ethereum Foundation Blog",
@@ -4396,7 +4985,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-051",
+  "id": "pq-063",
   "category": "pqc",
   "title": "RFC 10024: Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3",
   "source": "RFC Editor (IETF)",
@@ -4418,7 +5007,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-052",
+  "id": "pq-064",
   "category": "pqc",
   "title": "Discovering cryptographic weaknesses with Claude (HAWK key-recovery attack; HAWK withdrawn from NIST round 3)",
   "source": "Anthropic",
@@ -4442,7 +5031,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/35"
  },
  {
-  "id": "pq-053",
+  "id": "pq-065",
   "category": "pqc",
   "title": "New Windows Features to Secure Today's Data in a Post-Quantum World",
   "source": "Microsoft Tech Community",
@@ -4464,7 +5053,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-054",
+  "id": "pq-066",
   "category": "pqc",
   "title": "OMB M-26-15: Execution of the Migration to Post-Quantum Cryptography",
   "source": "White House OMB",
@@ -4488,7 +5077,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/24"
  },
  {
-  "id": "pq-055",
+  "id": "pq-067",
   "category": "pqc",
   "title": "정부, 국가 주요 인프라 '양자내성암호 전환' 확대",
   "source": "연합뉴스",
@@ -4511,7 +5100,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-056",
+  "id": "pq-068",
   "category": "pqc",
   "title": "Cloudflare targets 2029 for full post-quantum security",
   "source": "Cloudflare Blog",
@@ -4536,7 +5125,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/21"
  },
  {
-  "id": "pq-057",
+  "id": "pq-069",
   "category": "pqc",
   "title": "Quantum frontiers may be closer than they appear (Google's timeline for PQC migration)",
   "source": "Google (blog.google)",
@@ -4558,7 +5147,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/21"
  },
  {
-  "id": "pq-058",
+  "id": "pq-070",
   "category": "pqc",
   "title": "Safeguarding cryptocurrency by disclosing quantum vulnerabilities responsibly",
   "source": "Google Research",
@@ -4580,7 +5169,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/20"
  },
  {
-  "id": "pq-059",
+  "id": "pq-071",
   "category": "pqc",
   "title": "Shor's algorithm is possible with as few as 10,000 reconfigurable atomic qubits (arXiv:2603.28627)",
   "source": "arXiv / Oratomic",
@@ -4603,7 +5192,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/20"
  },
  {
-  "id": "pq-060",
+  "id": "pq-072",
   "category": "pqc",
   "title": "Bitcoin Took Its First Step Against Quantum Computers (BIP-360)",
   "source": "Forbes",
@@ -4624,7 +5213,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-061",
+  "id": "pq-073",
   "category": "pqc",
   "title": "New Architecture Could Cut Quantum Hardware Needed to Break RSA-2048 by Tenfold (Pinnacle)",
   "source": "The Quantum Insider",
@@ -4645,7 +5234,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-062",
+  "id": "pq-074",
   "category": "pqc",
   "title": "KpqC SMAUG-T & HAETAE official site (KpqC final algorithms)",
   "source": "CryptoLab / KpqC",
@@ -4667,7 +5256,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-063",
+  "id": "pq-075",
   "category": "pqc",
   "title": "FIPS 206 (FN-DSA) Status Update",
   "source": "NIST PQC Forum",
@@ -4688,7 +5277,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-064",
+  "id": "pq-076",
   "category": "pqc",
   "title": "Chrome Quantum-resistant Root Program - FAQ (Merkle Tree Certificates)",
   "source": "Google Chrome",
@@ -4710,7 +5299,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-065",
+  "id": "pq-077",
   "category": "pqc",
   "title": "Post-Quantum Cryptography APIs Now Generally Available on Microsoft Platforms",
   "source": "Microsoft Tech Community",
@@ -4732,7 +5321,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-066",
+  "id": "pq-078",
   "category": "pqc",
   "title": "Signal Protocol and Post-Quantum Ratchets (SPQR)",
   "source": "Signal",
@@ -4753,7 +5342,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-067",
+  "id": "pq-079",
   "category": "pqc",
   "title": "A Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography (EU)",
   "source": "European Commission",
@@ -4774,7 +5363,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-068",
+  "id": "pq-080",
   "category": "pqc",
   "title": "Get ahead with quantum-secure cryptography (WWDC25)",
   "source": "Apple Developer",
@@ -4795,7 +5384,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-069",
+  "id": "pq-081",
   "category": "pqc",
   "title": "How to factor 2048 bit RSA integers with less than a million noisy qubits (arXiv:2505.15917)",
   "source": "arXiv / Google",
@@ -4815,7 +5404,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-070",
+  "id": "pq-082",
   "category": "pqc",
   "title": "NIST Selects HQC as Fifth Algorithm for Post-Quantum Encryption",
   "source": "NIST",
@@ -4836,7 +5425,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "pq-071",
+  "id": "pq-083",
   "category": "pqc",
   "title": "NIST IR 8547 (Initial Public Draft): Transition to Post-Quantum Cryptography Standards",
   "source": "NIST",
@@ -4859,6 +5448,75 @@
  {
   "id": "sw-001",
   "category": "software",
+  "title": "Improved quantum algorithm for factoring integers with Jacobi symbol",
+  "source": "arXiv (IBM Research)",
+  "date": "2026-12-03",
+  "date_precision": "day",
+  "url": "https://arxiv.org/abs/2612.06046",
+  "summary_ko": "IBM 리서치가 야코비 기호 계산을 이용한 구조화된 무제곱 정수 인수분해 양자 알고리즘을 개선해, 기존 명시적 구현 대비 큐비트와 토폴리 게이트를 약 절반으로 줄였다고 발표했다(프리프린트). 일반 RSA가 아닌 특정 구조의 정수에 해당한다.",
+  "summary_en": "IBM Research's preprint halves qubit and Toffoli counts for Jacobi-symbol-based factoring of structured square-free integers.",
+  "tags": [
+   "algorithms",
+   "factoring",
+   "resource-estimation",
+   "preprint"
+  ],
+  "entities": [
+   "IBM"
+  ],
+  "importance": 3,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "sw-002",
+  "category": "software",
+  "title": "큐노바, 세계 첫 80큐비트 양자컴 계산 '실용화 정확도' 도달",
+  "source": "ZDNet Korea",
+  "date": "2026-12-02",
+  "date_precision": "day",
+  "url": "https://zdnet.co.kr/view/?no=20261202101226",
+  "summary_ko": "국내 큐노바컴퓨팅이 자체 알고리즘 HI-VQE로 IBM Quantum System Two와 리켄 후가쿠를 결합해 철-황(4Fe-4S) 클러스터 전자구조를 80큐비트로 계산, DMRG 기준값과 약 0.7kcal/mol 차이로 화학적 정확도를 달성했다고 밝혔다. HI-VQE 2.0과 유체 해석용 HI-VQNS도 공개했으며 AWS 마켓플레이스로 제공한다.",
+  "summary_en": "Korea's Qunova reports chemical accuracy (~0.7 kcal/mol vs DMRG) on an 80-qubit 4Fe-4S calculation using HI-VQE with IBM hardware and Fugaku.",
+  "tags": [
+   "chemistry",
+   "hybrid",
+   "Korea",
+   "HPC"
+  ],
+  "entities": [
+   "Qunova Computing",
+   "IBM",
+   "RIKEN"
+  ],
+  "importance": 3,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "sw-003",
+  "category": "software",
+  "title": "Q-CTRL Expands Fire Opal into Fault-Tolerant Quantum Computing",
+  "source": "Q-CTRL",
+  "date": "2026-12-01",
+  "date_precision": "day",
+  "url": "https://q-ctrl.com/blog/q-ctrl-expands-fire-opal-into-fault-tolerant-quantum-computing",
+  "summary_ko": "Q-CTRL이 내결함성 양자컴퓨팅용 성능 소프트웨어 'Fire Opal FTQC'를 출시하고, 첫 모듈로 비싼 T 게이트 수를 줄이는 Clifford+T 합성기를 Qiskit·NVIDIA CUDA-Q용 오픈소스로 공개했다.",
+  "summary_en": "Q-CTRL launched Fire Opal FTQC and open-sourced a Clifford+T synthesizer for Qiskit and CUDA-Q.",
+  "tags": [
+   "compiler",
+   "FTQC",
+   "open-source",
+   "Qiskit",
+   "CUDA-Q"
+  ],
+  "entities": [
+   "Q-CTRL"
+  ],
+  "importance": 3,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "sw-004",
+  "category": "software",
   "title": "The Price of Quantum Advantage in Computational Chemistry",
   "source": "arXiv",
   "date": "2026-11-25",
@@ -4877,7 +5535,7 @@
   "added": "2026-11-30"
  },
  {
-  "id": "sw-002",
+  "id": "sw-005",
   "category": "software",
   "title": "Finding faster quantum algorithms with agents and formal verification",
   "source": "Google DeepMind",
@@ -4902,7 +5560,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/60"
  },
  {
-  "id": "sw-003",
+  "id": "sw-006",
   "category": "software",
   "title": "BMO Demonstrates Quantum Utility in Machine Learning Application Using IBM Quantum Computers",
   "source": "BMO Newsroom",
@@ -4926,7 +5584,7 @@
   "added": "2026-11-23"
  },
  {
-  "id": "sw-004",
+  "id": "sw-007",
   "category": "software",
   "title": "NVIDIA Announces Collaboration With IBM and Fermi National Accelerator Laboratory to Launch Quantum-Classical Codesign Platform, Plus Error-Correction Breakthrough to Advance Practical Quantum Computing",
   "source": "NVIDIA Newsroom",
@@ -4949,7 +5607,7 @@
   "added": "2026-11-23"
  },
  {
-  "id": "sw-005",
+  "id": "sw-008",
   "category": "software",
   "title": "Q-CTRL Deploys Fire Opal Dynamics Simulator on IBM Quantum Functions, Achieving 12× Speedup on Nighthawk",
   "source": "Quantum Computing Report",
@@ -4972,7 +5630,28 @@
   "added": "2026-11-16"
  },
  {
-  "id": "sw-006",
+  "id": "sw-009",
+  "category": "software",
+  "title": "A short proof of the Aaronson-Ambainis Conjecture via the completion framework",
+  "source": "arXiv (Stony Brook)",
+  "date": "2026-11-09",
+  "date_precision": "day",
+  "url": "https://arxiv.org/abs/2611.12795",
+  "summary_ko": "스토니브룩대 Podder 연구팀이 17년 묵은 아론슨–앰배니스 추측을 5쪽 분량으로 증명했다고 발표했다. 전체 함수가 아닌 대부분의 입력에서 양자 질의 알고리즘이 고전 대비 극적인 속도 향상을 낼 수 없는 조건을 명확히 해, 양자 우위가 가능한 문제 구조에 대한 이론적 이해를 넓힌다.",
+  "summary_en": "Stony Brook researchers posted a five-page proof of the Aaronson–Ambainis conjecture, clarifying limits on quantum query speedups.",
+  "tags": [
+   "theory",
+   "complexity",
+   "query-complexity"
+  ],
+  "entities": [
+   "Stony Brook University"
+  ],
+  "importance": 3,
+  "added": "2026-12-07"
+ },
+ {
+  "id": "sw-010",
   "category": "software",
   "title": "Machine learning quantum data to accelerate quantum Monte Carlo (arXiv:2611.08151)",
   "source": "arXiv (Google Quantum AI·Sandia 등)",
@@ -4996,7 +5675,7 @@
   "added": "2026-11-16"
  },
  {
-  "id": "sw-007",
+  "id": "sw-011",
   "category": "software",
   "title": "Breaking the quantum barriers for Graph Collision",
   "source": "arXiv (arXiv:2611.05356)",
@@ -5023,7 +5702,7 @@
   "added": "2026-11-09"
  },
  {
-  "id": "sw-008",
+  "id": "sw-012",
   "category": "software",
   "title": "IBM, AMD advance quantum error correction decoding at scale (Pelagos open-source release)",
   "source": "IBM Quantum Blog",
@@ -5048,7 +5727,7 @@
   "added": "2026-11-23"
  },
  {
-  "id": "sw-009",
+  "id": "sw-013",
   "category": "software",
   "title": "Ultra-large-scale compilation and manipulation of quantum circuits with Pandora (npj Quantum Information)",
   "source": "npj Quantum Information / Aalto University",
@@ -5070,7 +5749,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "sw-010",
+  "id": "sw-014",
   "category": "software",
   "title": "Quantinuum and Oracle advance hybrid quantum-AI computing with early access to Helios",
   "source": "Quantinuum",
@@ -5093,7 +5772,7 @@
   "added": "2026-10-26"
  },
  {
-  "id": "sw-011",
+  "id": "sw-015",
   "category": "software",
   "title": "Announcing the Verifiable Quantum Circuit Compilation Competition on Kaggle",
   "source": "Google Open Source Blog",
@@ -5116,7 +5795,7 @@
   "added": "2026-10-26"
  },
  {
-  "id": "sw-012",
+  "id": "sw-016",
   "category": "software",
   "title": "Leveraging verifiable structure in quantum circuits to find more efficient compilations with agentic AI (arXiv:2610.23832)",
   "source": "arXiv / Google Quantum AI",
@@ -5138,7 +5817,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "sw-013",
+  "id": "sw-017",
   "category": "software",
   "title": "qBraid launches qBraid OS for QPU operators",
   "source": "qBraid",
@@ -5161,7 +5840,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "sw-014",
+  "id": "sw-018",
   "category": "software",
   "title": "NVIDIA runs record simulation of fault-tolerant quantum computing at Jülich Supercomputing Centre",
   "source": "NVIDIA Newsroom",
@@ -5184,7 +5863,7 @@
   "added": "2026-10-26"
  },
  {
-  "id": "sw-015",
+  "id": "sw-019",
   "category": "software",
   "title": "Correlated decoding loses the surface code’s effective distance below threshold (arXiv:2610.26785)",
   "source": "arXiv / Leiden University, Riverlane",
@@ -5206,7 +5885,7 @@
   "added": "2026-10-26"
  },
  {
-  "id": "sw-016",
+  "id": "sw-020",
   "category": "software",
   "title": "Designing more efficient quantum circuits with Claude",
   "source": "Anthropic",
@@ -5227,7 +5906,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-017",
+  "id": "sw-021",
   "category": "software",
   "title": "Qiskit 2.6.0 release",
   "source": "Qiskit (GitHub)",
@@ -5249,7 +5928,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-018",
+  "id": "sw-022",
   "category": "software",
   "title": "Amazon Braket now in scope for FedRAMP Class C",
   "source": "AWS",
@@ -5271,7 +5950,7 @@
   "added": "2026-10-19"
  },
  {
-  "id": "sw-019",
+  "id": "sw-023",
   "category": "software",
   "title": "FirstQFM Model Cuts Single-Qubit Gate Times 33% on QuantWare Processor",
   "source": "The Quantum Insider",
@@ -5294,7 +5973,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-020",
+  "id": "sw-024",
   "category": "software",
   "title": "EigenOrbit Releases Open-Source eigenkit Quantum Computing Library",
   "source": "The Quantum Insider",
@@ -5315,7 +5994,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-021",
+  "id": "sw-025",
   "category": "software",
   "title": "Software advance could aid quantum progress (fast Gaussian boson sampling emulator)",
   "source": "University of Edinburgh",
@@ -5338,7 +6017,7 @@
   "added": "2026-10-19"
  },
  {
-  "id": "sw-022",
+  "id": "sw-026",
   "category": "software",
   "title": "Quantum advantage via public cloud on IBM Nighthawk (random circuit sampling)",
   "source": "BlueQubit",
@@ -5361,7 +6040,7 @@
   "added": "2026-11-02"
  },
  {
-  "id": "sw-023",
+  "id": "sw-027",
   "category": "software",
   "title": "Scaling AI-driven chip design with open agent factories",
   "source": "IBM Research",
@@ -5383,7 +6062,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-024",
+  "id": "sw-028",
   "category": "software",
   "title": "Bring your own decoder: hierarchical QEC decoding with Backline, NVIDIA Ising, and PyMatching",
   "source": "PennyLane Blog (Xanadu)",
@@ -5407,7 +6086,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-025",
+  "id": "sw-029",
   "category": "software",
   "title": "Simulating NMR on a Quantum Computer: A Step Toward Practical Quantum Chemistry",
   "source": "Quantinuum",
@@ -5430,7 +6109,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-026",
+  "id": "sw-030",
   "category": "software",
   "title": "Haiqu Releases AgenticOS to Plan and Check Quantum Research",
   "source": "The Quantum Insider",
@@ -5452,7 +6131,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-027",
+  "id": "sw-031",
   "category": "software",
   "title": "Low-Overhead Quantum Error Correction with Boundary-Connected Planar Modules (arXiv:2610.03682)",
   "source": "arXiv / Google Quantum AI & DeepMind",
@@ -5476,7 +6155,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/26"
  },
  {
-  "id": "sw-028",
+  "id": "sw-032",
   "category": "software",
   "title": "D-Wave Launches Gate-Model Simulator Beta Program, Advancing Error-Aware Programming Capabilities",
   "source": "D-Wave",
@@ -5500,7 +6179,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-029",
+  "id": "sw-033",
   "category": "software",
   "title": "Exponential quantum advantages for decoded quantum interferometry in the streaming setting (arXiv:2610.01902)",
   "source": "arXiv",
@@ -5520,7 +6199,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-030",
+  "id": "sw-034",
   "category": "software",
   "title": "A provable quantum advantage for approximate optimization via decoded quantum interferometry (arXiv:2610.02145)",
   "source": "arXiv",
@@ -5540,7 +6219,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-031",
+  "id": "sw-035",
   "category": "software",
   "title": "IonQ Demonstrates Industry's First End-to-End Real-Time Quantum Error Decoder",
   "source": "IonQ",
@@ -5561,7 +6240,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-032",
+  "id": "sw-036",
   "category": "software",
   "title": "CUDA-Q 0.16.0 release (CUDA-Q Logical 0.1.1)",
   "source": "NVIDIA CUDA-Q docs",
@@ -5583,7 +6262,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-033",
+  "id": "sw-037",
   "category": "software",
   "title": "Guppy v1 stable release / Nexus Developer Platform 26.1",
   "source": "Quantinuum Docs",
@@ -5604,7 +6283,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-034",
+  "id": "sw-038",
   "category": "software",
   "title": "IBM's Three Quantum Advantage Claims, Fact-Checked",
   "source": "PostQuantum.com",
@@ -5629,7 +6308,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/15"
  },
  {
-  "id": "sw-035",
+  "id": "sw-039",
   "category": "software",
   "title": "Release News: Qiskit v2.5 is here!",
   "source": "IBM Quantum Blog",
@@ -5651,7 +6330,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-036",
+  "id": "sw-040",
   "category": "software",
   "title": "Cirq v1.7.0 release",
   "source": "GitHub (quantumlib)",
@@ -5672,7 +6351,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-037",
+  "id": "sw-041",
   "category": "software",
   "title": "AWS Deepens Strategic Collaboration with QuEra to Bring Fault-Tolerant Quantum Computing to Amazon Braket",
   "source": "AWS Quantum Technologies Blog",
@@ -5694,7 +6373,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-038",
+  "id": "sw-042",
   "category": "software",
   "title": "Majorana 2, made more reliable with Microsoft Discovery agentic AI",
   "source": "Microsoft",
@@ -5715,7 +6394,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-039",
+  "id": "sw-043",
   "category": "software",
   "title": "Stim v1.16.0 - Flowing Circuits",
   "source": "GitHub (quantumlib)",
@@ -5736,7 +6415,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-040",
+  "id": "sw-044",
   "category": "software",
   "title": "Amazon Braket launches Rigetti Cepheus-1-108Q superconducting device",
   "source": "AWS Quantum Technologies Blog",
@@ -5758,7 +6437,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-041",
+  "id": "sw-045",
   "category": "software",
   "title": "Tensor Networks with Belief Propagation Cannot Feasibly Simulate Google's Quantum Echoes Experiment (arXiv:2604.15427)",
   "source": "arXiv",
@@ -5780,7 +6459,7 @@
   "github_issue": "https://github.com/litkhai/notes-on-quantum/issues/16"
  },
  {
-  "id": "sw-042",
+  "id": "sw-046",
   "category": "software",
   "title": "Google Opens Early Access to 'Willow' Quantum Processor, Invites Experimental Proposals",
   "source": "The Quantum Insider",
@@ -5801,7 +6480,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-043",
+  "id": "sw-047",
   "category": "software",
   "title": "Introducing cudaq-realtime for programming the Logical QPU",
   "source": "NVIDIA CUDA-Q Blog",
@@ -5823,7 +6502,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-044",
+  "id": "sw-048",
   "category": "software",
   "title": "Powerful new developer tools increase the versatility of the Microsoft Quantum platform",
   "source": "Microsoft Azure Quantum Blog",
@@ -5844,7 +6523,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-045",
+  "id": "sw-049",
   "category": "software",
   "title": "Tianyan: Cloud services with quantum advantage (arXiv:2512.10504)",
   "source": "arXiv",
@@ -5866,7 +6545,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-046",
+  "id": "sw-050",
   "category": "software",
   "title": "Quantum Advantage Tracker: the race to advantage",
   "source": "IBM Quantum Blog",
@@ -5890,7 +6569,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-047",
+  "id": "sw-051",
   "category": "software",
   "title": "NVIDIA Introduces NVQLink — Connecting Quantum and GPU Computing",
   "source": "NVIDIA Newsroom",
@@ -5911,7 +6590,7 @@
   "added": "2026-10-18"
  },
  {
-  "id": "sw-048",
+  "id": "sw-052",
   "category": "software",
   "title": "HSBC says quantum computing trial helps bond trading",
   "source": "Reuters",
