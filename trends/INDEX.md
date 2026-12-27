@@ -1,14 +1,14 @@
 # 양자 기술 동향 인덱스
 
-_최종 업데이트: 2026-12-21 (KST) · 기간: 대략 2025-10 ~ 2026-10 (일부 '참고 항목'은 기준 문서로 그 이전 포함) · 총 338건_
+_최종 업데이트: 2026-12-28 (KST) · 기간: 대략 2025-10 ~ 2026-10 (일부 '참고 항목'은 기준 문서로 그 이전 포함) · 총 366건_
 
 > ⭐ = 중요도(1~5). 주요 항목은 GitHub 이슈(litkhai/notes-on-quantum)로도 기록됨. 날짜가 `YYYY-MM` 또는 `YYYY`인 항목은 출처에서 정확한 일자를 확인하지 못한 경우입니다. 원본 데이터: `index.jsonl`
 
 ## 목차
-- [1. 양자컴퓨팅 하드웨어·연구 돌파구](#hardware) (70건)
-- [2. 기업·투자·시장 동향 (정부 프로그램 포함)](#market) (115건)
-- [3. 양자내성암호(PQC)·보안](#pqc) (93건)
-- [4. 양자 소프트웨어·알고리즘·클라우드](#software) (60건)
+- [1. 양자컴퓨팅 하드웨어·연구 돌파구](#hardware) (75건)
+- [2. 기업·투자·시장 동향 (정부 프로그램 포함)](#market) (124건)
+- [3. 양자내성암호(PQC)·보안](#pqc) (103건)
+- [4. 양자 소프트웨어·알고리즘·클라우드](#software) (64건)
 
 <a id="hardware"></a>
 ## 1. 양자컴퓨팅 하드웨어·연구 돌파구
@@ -30,8 +30,19 @@ _최종 업데이트: 2026-12-21 (KST) · 기간: 대략 2025-10 ~ 2026-10 (일�
 - **(12월 1주 업데이트) 초전도 논리 연산·실시간 디코딩 경쟁**: USTC가 107큐비트 칩에서 표면 코드 논리 CNOT·H·S를 사후선택 없이 구현했지만 CNOT 충실도는 약 55%에 그쳤다([Science](https://www.science.org/doi/10.1126/science.aek2102)). 퀀티누엄은 Helios에서 NVQLink로 연결한 GPU 실시간 디코딩으로 범용 내결함성 연산을 시연했고([Quantinuum](https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding)), Alice & Bob·리게티–Riverlane도 디코더 지연 경쟁에 가세.
 - **(12월 2주 업데이트) 양자우위 주장과 오류 억제 기법의 다변화**: BlueQubit·리켄이 Helios에서 전하 보존 OTOC로 '휴리스틱' 양자우위를 주장했고(핵심 아이디어 상당수를 AI 에이전트가 도출)([arXiv](https://arxiv.org/abs/2612.10163)), MIT는 상태 정화 프로토콜 QPA로 IBM 프로세서에서 충실도를 최대 약 10%p 높였다([MIT](https://news.mit.edu/2026/new-protocol-purifies-qubits-to-preserve-their-fragile-states-1209)). 고전 기법의 반격 여부를 함께 지켜봐야 함.
 - **(12월 3주 업데이트) 색 코드 매직 게이트 임계값 돌파와 BB 코드 첫 논리 게이트**: JPMorganChase가 퀀티누엄 Helios에서 거리-5 색 코드 T 게이트의 임계값 이하 오류 억제(비충실도 3.5×10⁻⁴, Λ=1.8)와 최대 1,000개 T 게이트·6분 연속 가동을 실증했고([arXiv](https://arxiv.org/abs/2612.27134)), 저장대·칭화대·허페이 국립연구소는 36큐비트 초전도 칩에서 이변량 자전거(BB) qLDPC 코드의 첫 논리 게이트를 시연했다([Quantum.world](https://quantum.world/news/bivariate-bicycle-code-logical-gates-superconducting-processor)). JPMorganChase·Infleqtion은 중성원자 Sqale 30 논리 큐비트로 모기지 풀링(MBS) 문제를 시험했고([QCR](https://quantumcomputingreport.com/jpmorganchase-and-infleqtion-test-30-logical-qubits-on-a-mortgage-pooling-problem/)), 국방과학연구소(ADD)는 국내 최초 10km급 차량형 무선 양자암호통신 야외 실증에 성공했다([정책브리핑](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794029)).
+- **(12월 4주 업데이트) 실리콘 스핀도 '다중 코드 QEC' 경쟁에 합류**: IBM 실리콘 스핀 팀이 교환 전용 실리콘 프로세서에서 표면·컬러·연접 코드 3종 다회 오류정정과 반복 코드 기준 100만 라운드당 1회 미만 논리 오류를 보고했다([arXiv](https://arxiv.org/abs/2612.31343)). 네트워크 측면에서는 QuTech가 공진기 없이 칩 도파로 속 다이아몬드 SnV 큐비트 간 원격 얽힘을 실증했고([QuTech](https://qutech.nl/2026/12/24/quantum-network-link-on-chip-qubits/)), MIT는 폴라리톤으로 원자 상태를 100배 이상 빠르게 비파괴 판독해([MIT](https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223)) 중성원자 판독 병목 해소 가능성을 보였다.
 
 ### 항목 (최신순)
+- **2026-12-24** [Quantum network link demonstrated between scalable on-chip qubits](https://qutech.nl/2026/12/24/quantum-network-link-on-chip-qubits/) — QuTech ⭐⭐⭐  
+  델프트공대(QuTech) 핸슨 그룹이 칩 위 광대역 도파로에 집적된 두 다이아몬드 주석-공공(SnV) 큐비트 사이에 원격 얽힘을 생성했다고 Science에 발표했다.
+- **2026-12-23** [Physicists use light to “see” an atom, without actually illuminating it](https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223) — MIT News ⭐⭐⭐  
+  MIT·하버드 연구진이 리드베리 원자 구름을 통과하는 광자를 폴라리톤으로 바꿔, 빔 밖에 있는 단일 리드베리 원자의 양자 상태를 직접 비추지 않고 수십 마이크로초 안에 비파괴적으로 판독했다고 Physical Review X에 발표했다.
+- **2026-12-23** [Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks](https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks/) — The Quantum Insider ⭐⭐  
+  와세다대·리켄 연구진이 두께 310nm 광 나노파이버를 따라 200개 광집게를 배치해 평균 155개의 세슘 원자를 포획하고, 100개 이상의 개별 주소 지정 가능한 원자를 단일 파이버에 연결했다(Science Advances).
+- **2026-12-21** [Andhra CM unveils Amaravati Quantum Valley logo, launches indigenous 10-qubit processor](https://www.ptinews.com/story/national/andhra-cm-unveils-amaravati-quantum-valley-logo-launches-indigenous-10-qubit-processor/4380379) — PTI ⭐⭐  
+  인도 안드라프라데시주가 'Quantum Leap Day' 행사에서 Srsti(Srishti) Quantum과 SRM-IST가 공동 개발한 국산 10큐비트 초전도 프로세서를 공개하고, 아마라바티 소재 기업들의 극저온 장비 등 양자 제품의 미국·유럽 수출을 시작했다.
+- **2026-12-18** [Flexible quantum error correction in silicon (arXiv:2612.31343)](https://arxiv.org/abs/2612.31343) — arXiv / IBM Silicon Spin Qubit Team ⭐⭐⭐⭐ · [이슈 #92](https://github.com/litkhai/notes-on-quantum/issues/92)  
+  IBM 실리콘 스핀 큐비트 팀이 극저온 제어 교환 전용(exchange-only) 실리콘 프로세서에서 표면·컬러·연접(concatenated) 코드 3종으로 다회 양자 오류정정을 실증했다.
 - **2026-12-17** [Three New Studies Cap a Breakthrough Year for Quantinuum](https://www.quantinuum.com/blog/three-new-studies-cap-a-breakthrough-year-for-quantinuum) — Quantinuum ⭐⭐⭐  
   퀀티누엄이 Helios 이온트랩 프로세서에서 수행한 연말 연구 3편을 공개했다.
 - **2026-12-16** [Magic gates below the color code threshold](https://arxiv.org/abs/2612.27134) — arXiv (JPMorganChase / Quantinuum Helios) ⭐⭐⭐⭐⭐ · [이슈 #81](https://github.com/litkhai/notes-on-quantum/issues/81)  
@@ -193,8 +204,27 @@ _최종 업데이트: 2026-12-21 (KST) · 기간: 대략 2025-10 ~ 2026-10 (일�
 - **(12월 1주 업데이트) 국가 조달형 프로그램과 대형 투자**: 영국 ProQure 1단계가 11개사에 1.4억 파운드를 배정했고(IonQ 256큐비트·Infleqtion 1,000큐비트 등)([GOV.UK](https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation)), 콴델라가 1.3억 유로를 유치해 한국 공급 확대를 예고([전자신문](https://www.etnews.com/20261202000284)). 한국은 '국산 양자컴퓨터 그랜드 제조 챌린지'(3년 427.9억원, 5개 과제 내외)를 공식 공고([과기정통부](https://www.msit.go.kr/bbs/view.do?bbsSeqNo=100&mId=311&mPid=121&nttSeqNo=3186918&sCode=user)).
 - **(12월 2주 업데이트) 대형 투자·상용 납품과 함께 '수출통제'가 새 변수로**: Atom Computing 3.55억 달러 시리즈 D(기업가치 약 60억 달러)([Business Wire](https://www.businesswire.com/news/home/20261208853186/en/Atom-Computing-Raises-%24355-Million-Series-D-at-a-%246-Billion-Post-Money-Valuation-Following-Record-Year-of-Commercial-and-Technical-Milestones)), 구글의 첫 상용 온프레미스 계약(MIT)([Google](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/)), D-Wave의 국방 기업 Davidson 인수가 이어졌다. 동시에 미 BIS가 대형 헬륨 냉동기·Cryo-ECAD 등에 전 세계 수출허가를 의무화(12/15 시행)해 공급망 리스크가 커졌다([Federal Register](https://www.federalregister.gov/public-inspection/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies)).
 - **(12월 3주 업데이트) 한국 '국산 양자컴 완제품' 챌린지·미국 광자 공급망 투자**: 과기정통부가 기업 주도 '국산 양자컴퓨터 그랜드 제조챌린지'에 2027~2029년 국비 866억 원(총 990억 원)을 투입하고 내년 상반기 양자 클러스터 2곳을 추가 지정하기로 했다([연합뉴스](https://www.yna.co.kr/view/AKR20261216174851017)). 퀀티누엄은 2029년 Apollo·2030년대 Lumos용 미국 집적 광자 공급망 확보를 위해 Monarch Quantum에 4,000만 달러(+2,000만 달러 옵션)를 전략 투자했고([Quantinuum](https://ir.quantinuum.com/news-releases/news-release-details/quantinuum-announces-strategic-investment-monarch-quantum)), IQM은 영국 ProQure 1,400만 파운드 컨소시엄 주관·에든버러 R&D 허브를 발표했으며([IQM](https://iqm.tech/press-releases/iqm-selected-to-lead-gbp-14-million-quantum-computing-consortium-as-part-of-uk-governments-proqure-program-announces-plans-to-open-a-new-rd-hub-in-edinburgh-to-support-the-project/)), 미 NSF는 3,300만 달러 Quantum+X 챌린지를 출범했다([QCR](https://quantumcomputingreport.com/u-s-national-science-foundation-launches-33-million-quantumx-grand-research-challenge-with-eight-industry-partners/)).
+- **(12월 4주 업데이트) 연말 '국가 주권형' 투자와 아시아 배치 확대**: 캐나다는 퀀텀 챔피언스 2단계 최대 2억 캐나다달러([Canada](https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html)), 이스라엘은 2.5억 셰켈 규모 다중 방식 국가 양자센터(QUARC-IL)를 확정했다([Ctech](https://www.calcalistech.com/ctechnews/article/bjcufetwme)). Pasqal은 베트남 FPT에 140큐비트 시스템을 팔아 아시아 첫 상용 판매를 기록했다([Pasqal](https://www.pasqal.com/newsroom/pasqal-and-fpt-to-deploy-vietnams-first-100-qubit-quantum-computer-and-advance-the-quantum-computing-ecosystem-across-asia/)). 한국은 양자기술산업법 시행령 개정(12/23 공포·시행, 핵심기반시설 양자사업 영향평가·규제특례·국방 지원)([법령](https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=014760&lsRvsGubun=all))과 서울시 631억 원 QX 전략([연합뉴스](https://www.yna.co.kr/view/AKR20261221100900004))으로 제도·지역 기반을 갖췄다.
 
 ### 항목 (최신순)
+- **2026-12-23** [양자과학기술 및 양자산업 육성에 관한 법률 시행령 일부개정령 공포·시행 (대통령령 제36967호)](https://www.law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=014760&lsRvsGubun=all) — 국가법령정보센터 ⭐⭐⭐⭐ · [이슈 #89](https://github.com/litkhai/notes-on-quantum/issues/89)  
+  개정 양자기술산업법(11/20 시행)의 위임사항을 정한 시행령 일부개정령이 12월 23일 국무회의를 거쳐 공포·시행됐다.
+- **2026-12-23** [Israel invests $75 million in national quantum computing center](https://www.calcalistech.com/ctechnews/article/bjcufetwme) — Ctech (Calcalist) ⭐⭐⭐  
+  이스라엘 혁신청이 QUARC-IL 컨소시엄(하다사 의료원·히브리대·IAI·바일란대·QuamCore 등)을 국가 양자컴퓨팅 센터 사업자로 선정했다.
+- **2026-12-22** [Infleqtion to Acquire Rydberg Technologies, Accelerating the Commercialization of Quantum RF Sensing](https://infleqtion.com/newsroom/announcements/infleqtion-to-acquire-rydberg-technologies/) — Infleqtion ⭐⭐⭐  
+  Infleqtion(NYSE: INFQ)이 미시간주 앤아버의 Rydberg Technologies와 베를린 계열사 Rydberg Photonics를 인수하는 최종 계약을 체결했다.
+- **2026-12-22** [448th Supply Chain Management Wing, Quantum Research Sciences and IBM Achieve Historic Milestone: Deployment of the World’s First Commercial Quantum Computing Solution](https://quantumcomputingreport.com/448th-supply-chain-management-wing-quantum-research-sciences-and-ibm-achieve-historic-milestone-deployment-of-the-worlds-first-commercial-quantum-computing-solution/) — Quantum Computing Report (USAF announcement) ⭐⭐⭐  
+  미 공군 틴커 기지 제448 공급망관리비행단이 Quantum Research Sciences의 'Q-AIM'을 IBM 양자컴퓨터에서 실행해 간헐 수요 예비부품의 구매·수리 결정을 내리는 운영 배치를 발표했다.
+- **2026-12-21** [신약 개발·반도체 설계에 양자기술 활용…서울시, 631억원 투입](https://www.yna.co.kr/view/AKR20261221100900004) — 연합뉴스 ⭐⭐⭐  
+  서울시가 '양자기술산업 중장기 발전전략'을 발표하고 2030년까지 631억원을 투입해 바이오·금융·AI 산업에 양자기술을 접목하는 양자전환(QX)을 추진한다.
+- **2026-12-21** [Canada advances to next phase of Quantum Champions Program to strengthen sovereign computing capabilities](https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html) — Government of Canada (ISED) ⭐⭐⭐  
+  캐나다 정부가 국방산업전략의 일환인 '캐나다 퀀텀 챔피언스 프로그램' 2단계를 발표하고 최대 2억 캐나다달러의 기여금을 제안했다.
+- **2026-12-21** [Pasqal and FPT to Deploy Vietnam’s First 100+ Qubit Quantum Computer and Advance the Quantum Computing Ecosystem Across Asia](https://www.pasqal.com/newsroom/pasqal-and-fpt-to-deploy-vietnams-first-100-qubit-quantum-computer-and-advance-the-quantum-computing-ecosystem-across-asia/) — Pasqal ⭐⭐⭐  
+  Pasqal과 베트남 FPT가 7년 전략 계약을 체결해 140큐비트 중성원자 시스템 'Orion Gamma'를 FPT AI 팩토리에 배치·매각하기로 했다(2027년 가동 예정).
+- **2026-12-21** [Huayi Quantum raises hundreds of millions of yuan for trapped-ion quantum computers](https://technode.com/2026/12/21/huayi-quantum-raises-hundreds-of-millions-of-yuan-for-trapped-ion-quantum-computers/) — TechNode ⭐⭐  
+  칭화대 돤루밍 원사가 창업한 이온트랩 양자컴퓨터 기업 화이양자(HyQ)가 선전창업투자·화쿵기금 공동 주도로 수억 위안 규모 시리즈 B를 마쳤다.
+- **2026-12-18** [Quantum Art and MegazoneCloud Establish Strategic Partnership to Bring Commercial Quantum Computing to the Republic of Korea](https://www.prnewswire.com/news-releases/quantum-art-and-megazonecloud-establish-strategic-partnership-to-bring-commercial-quantum-computing-to-the-republic-of-korea-302972357.html) — PR Newswire ⭐⭐  
+  이스라엘 이온트랩 기업 Quantum Art와 메가존클라우드가 서울에서 MOU를 체결하고, 메가존클라우드의 8,000여 기업·연구·공공 고객에게 Quantum Art 하드웨어를 QaaS 형태로 제공하기로 했다.
 - **2026-12-17** [2029년 '국산 양자컴' 완제품 내놓는다…정부, 866억 지원(종합)](https://www.yna.co.kr/view/AKR20261216174851017) — 연합뉴스 ⭐⭐⭐⭐ · [이슈 #79](https://github.com/litkhai/notes-on-quantum/issues/79)  
   과기정통부가 '7대 SEED 양자 산업계 간담회'(삼성전자·LG전자 등 13개 기업 참석)에서 기업 주도 '국산 양자컴퓨터 그랜드 제조챌린지'를 발표했다.
 - **2026-12-17** [Google Selects Seven Research Projects to Explore Quantum Technology’s Role in Biology and Medicine](https://thequantuminsider.com/2026/12/17/google-selects-seven-research-projects-to-explore-quantum-technologys-role-in-biology-and-medicine/) — The Quantum Insider ⭐⭐  
@@ -446,8 +476,27 @@ _최종 업데이트: 2026-12-21 (KST) · 기간: 대략 2025-10 ~ 2026-10 (일�
 - **(12월 1주 업데이트) AI발 암호 위협이 PQC 시한을 당기다**: 앤트로픽의 AI 도출 격자 논문(실사용 파라미터엔 '은하적' 비용)([CIRG](https://cirg.org/statements/1/)) 직후 NSA가 프런티어 AI의 암호 관련 발견을 근거로 NSS의 즉시 PQC 전환을 권고했고([NSA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)), NIST는 더 공격적인 폐기 일정을 예고([NIST](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security)). 빅테크 9사 공동성명, Cloudflare 2027 전면 전환, NCSC·BSI·ASD·영란은행 동조, 비트코인 급락이 뒤따랐고, 한국은 TLS PQC 지원률 2.3%로 최하위권([Censys](https://censys.com/blog/how-ready-is-the-internet-for-the-post-quantum-transition/)).
 - **(12월 2주 업데이트) NSA 권고 이후 각국·업권의 후속 지침 확산**: 한국 과기정통부·KISA가 고위험 시스템 우선의 민간 PQC 전환 가이드 초안과 5대 산업 시범전환 결과를 공개했고([과기정통부](https://www.msit.go.kr/bbs/view.do?bbsSeqNo=94&nttSeqNo=3188067&sCode=user)), 인도 RBI는 금융권 2029년 전면 전환안을 제시했으며([RBI](https://rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?prid=64154)), 뉴욕주는 유틸리티에 2027-03-15 목표를 명령했다. 구글은 비트코인 키를 블록 시간 내(약 21초) 복구하는 분산 쇼어 공격 추정을 내놨다([Google Research](https://research.google/pubs/quantum-attacks-on-elliptic-curve-cryptography-within-the-block-times-of-most-cryptocurrencies/)).
 - **(12월 3주 업데이트) AI발 암호 위협으로 빅테크·가상자산·한국 PQC 일정 전면 가속**: 마이크로소프트가 프런티어 AI의 고전 암호 공격 위험을 이유로 핵심 제품·서비스의 하이브리드 PQC 전환 목표를 2029년에서 2027년 말로 2년 앞당겼고([Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/)), 바이낸스는 2027년 1월 말 ML-KEM/ML-DSA 인프라 전환·3월 콜드월렛 이전과 1,000만 달러 업계 지원을 발표했다([Bitcoin.com](https://news.bitcoin.com/security/how-binance-plans-protect-billions-crypto-quantum-threats/)). Alice & Bob·CISPA는 'Shor Cuts' 논문으로 RSA-2048 인수분해 논리 큐비트를 1,200개(시간 효율형 1,388개)·기대 토폴리 게이트를 최대 20% 더 줄였고([QCR](https://quantumcomputingreport.com/alice-bobs-shor-cuts-paper-trims-logical-qubits-toffoli-gates-and-shots-for-factoring-rsa-2048/)), 한국 정부는 2030년 PQC 전주기 기술 자립·독자 '한국형 PQC' 표준 및 QKD·PQC 연계망 로드맵을 공개한 데 이어([연합뉴스](https://www.yna.co.kr/view/AKR20261216104000017)) 금융위가 12월 23일 전 금융권 첫 양자보안 간담회를 소집했다([연합뉴스](https://www.yna.co.kr/view/AKR20261219054300002)).
+- **(12월 4주 업데이트) '2027년 말' 빅테크 시한과 2031년 정부 시한이 동조화**: 마이크로소프트(#83)에 이어 메타도 AI 지원 암호분석을 이유로 PQC 완화를 2027년 말까지 끝내고 인증 체계도 함께 전환하기로 했다([Meta](https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/)). 일본 총리는 우선 정부 시스템 2031년·전체 2035년 전환을 지시해([JIJI](https://jen.jiji.com/japan/politics/2026122500812/)) 한국 국정원(2031, #59)과 같은 시점을 택했다. 미 하원 정보·금융위 지도부 서한, HKMA 양자금융 전문가그룹 등 금융권 압박이 커졌고, 앱토스 메인넷·BNB 테스트넷 등 블록체인의 NIST PQ 서명 실적용도 이어졌다. FIPS 206(FN-DSA)·HQC 표준 초안은 여전히 미공개다.
 
 ### 항목 (최신순)
+- **2026-12-25** [PM Takaichi Instructs Govt Shift to Postquantum Cryptography](https://jen.jiji.com/japan/politics/2026122500812/) — JIJI Press ⭐⭐⭐⭐ · [이슈 #91](https://github.com/litkhai/notes-on-quantum/issues/91)  
+  다카이치 사나에 일본 총리가 사이버보안전략본부 회의에서 우선순위가 높은 정부 정보시스템의 암호를 2031년까지 PQC로 전환하라고 지시했다.
+- **2026-12-25** [Ruby 4.1.0 Released](https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/) — ruby-lang.org ⭐⭐  
+  Ruby 4.1.0이 출시돼 openssl gem에 ML-KEM 등 KEM용 encapsulate/decapsulate API가 추가되고(OpenSSL 3.5 이상), RubyGems는 기본으로 ML-DSA로 gem에 서명하며, dRuby는 양측이 OpenSSL 3.5 이상이면 X25519MLKEM768 하이브리드 키 교환을 기본 사용한다.
+- **2026-12-22** [Intelligence and Financial Services Lawmakers Push Financial Services Industry to Urgently Embrace Post-Quantum Cryptography](https://financialservices.house.gov/news/documentsingle.aspx?DocumentID=411285) — U.S. House Committee on Financial Services ⭐⭐⭐  
+  미 하원 정보위원회와 금융서비스위원회의 여야 위원장·간사 4인(Crawford·Himes·Hill·Waters)이 금융업계 리더들에게 서한을 보내 PQC 전환을 '암호 스프린트'이자 '실패할 수 없는 임무'로 규정하며 긴급한 이행을 촉구했다.
+- **2026-12-22** [Bitmine Announces the Post-Quantum Institutional Alliance with Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks and Kraken](https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-the-post-quantum-institutional-alliance-with-anchorage-digital-bitgo-bny-coinbase-ethereum-institutional-ethlabs-fireblocks-and-kraken-by-payward-to-secure-ethereums-future-302973278.html) — PR Newswire (Bitmine) ⭐⭐⭐  
+  최대 이더리움 트레저리 기업 Bitmine이 Anchorage Digital·BitGo·BNY·Coinbase·Fireblocks·Kraken 등과 '포스트 양자 기관 연합'을 결성했다.
+- **2026-12-22** [Marvell LiquidSecurity 2 Hardware Security Module Receives NIST Certification for Post-quantum Cryptography Algorithms](https://www.marvell.com/company/newsroom/marvell-liquidsecruity-2-hardware-security-modules-post-quantum-cryptography.html) — Marvell ⭐⭐  
+  마벨의 LiquidSecurity 2 HSM이 NIST CMVP에서 ML-KEM(FIPS 203)·ML-DSA(FIPS 204) 인증을 받았다(인증서 #5588, FIPS 140-3 레벨 3, 2031년 11월까지 유효).
+- **2026-12-21** [Accelerating Meta’s Migration to Post-Quantum Cryptography](https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/) — Engineering at Meta ⭐⭐⭐⭐ · [이슈 #90](https://github.com/litkhai/notes-on-quantum/issues/90)  
+  메타가 최근 AI 지원 암호분석이 현행 암호의 보안 여유를 줄였다며 PQC 전환을 가속해 계획된 완화 조치를 2027년 말까지 완료하겠다고 발표했다.
+- **2026-12-21** [HKMA establishes Quantum Finance Expert Group to prepare financial sector for quantum era](https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261221-4/) — HKMA ⭐⭐⭐  
+  홍콩금융관리국(HKMA)이 금융기관·학계·기술기업으로 구성된 '양자금융 전문가그룹'을 출범해 PQC 단계적 도입·암호 민첩성, QKD 시범사업, 리스크 모델링 등 양자컴퓨팅 금융 응용을 다루기로 했다.
+- **2026-12-21** [Aptos activates opt-in post-quantum signatures on mainnet via AIP-137](https://cryptobriefing.com/aptos-post-quantum-signatures-mainnet-aip-137/) — Crypto Briefing ⭐⭐  
+  앱토스가 거버넌스 제안 AIP-137(찬성 3억990만 APT, 반대 0)을 통해 NIST FIPS 205 해시 기반 서명 SLH-DSA-SHA2-128s를 메인넷에서 선택적으로 활성화했다(12/21 15:22 UTC).
+- **2026-12-21** [Hooke Upgrade of BSC (BEP-736: Post-Quantum Signature Verification Precompiles)](https://docs.bnbchain.org/announce/hooke-bsc/) — BNB Chain Docs ⭐⭐  
+  BNB 스마트체인의 Hooke 하드포크가 12월 21일 Chapel 테스트넷에서 활성화돼 ML-DSA-65(FIPS 204)·SLH-DSA-SHA2-128s(FIPS 205) 서명 검증 프리컴파일(BEP-736)이 도입됐다.
 - **2026-12-20** [금융권, 양자컴퓨터 위협에 공동 대응…양자내성암호 전환 논의](https://www.yna.co.kr/view/AKR20261219054300002) — 연합뉴스 ⭐⭐⭐  
   금융위원회가 12월 23일 이억원 금융위원장 주재로 유관기관과 업권별 협회가 참석하는 전 금융권 첫 양자보안 간담회를 개최한다.
 - **2026-12-19** [Alice & Bob’s “Shor Cuts” Paper Trims Logical Qubits, Toffoli Gates, and Shots for Factoring RSA-2048](https://quantumcomputingreport.com/alice-bobs-shor-cuts-paper-trims-logical-qubits-toffoli-gates-and-shots-for-factoring-rsa-2048/) — Quantum Computing Report ⭐⭐⭐⭐ · [이슈 #85](https://github.com/litkhai/notes-on-quantum/issues/85)  
@@ -490,6 +539,8 @@ _최종 업데이트: 2026-12-21 (KST) · 기간: 대략 2025-10 ~ 2026-10 (일�
   로이터 단독 보도에 따르면 영란은행이 12월 2일 첫 시스템 회복력 위원회(Systemic Resilience Council) 회의에서 은행들에 PQC 전환을 가능한 한 빨리 하라고 촉구했다.
 - **2026-12** [How ready is the Internet for the post-quantum transition?](https://censys.com/blog/how-ready-is-the-internet-for-the-post-quantum-transition/) — Censys ⭐⭐  
   Censys 집계에 따르면 TLS 서비스 약 1억 3,395만 개 중 2,692만 개(20.1%)가 PQC 키 교환을 1개 이상 지원한다.
+- **2026-12** [Codeword Masking Can Be Harmful Under Replay Attacks on HQC (ASIACRYPT 2026)](https://link.springer.com/chapter/10.1007/978-3-032-45186-6_2) — Springer (ASIACRYPT 2026) / DGIST ⭐⭐  
+  DGIST 김영식 교수팀이 NIST가 차기 표준으로 선정한 HQC의 실제 하드웨어(STM32) 구현에서 부채널·재전송(replay) 공격 취약점을 규명해 ASIACRYPT 2026에서 발표했다.
 - **2026-11-30** [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) — CIRG (Cryptography Incident Review Group) ⭐⭐⭐⭐⭐ · [이슈 #64](https://github.com/litkhai/notes-on-quantum/issues/64)  
   앤트로픽이 AI로 도출한 격자 암호 논문 4편(Lean 4 형식 증명 포함)을 공개했고, 핵심은 2의 거듭제곱 원분환 위 저랭크 모듈 격자(Module-LWE 일부 포함)에 대한 양자 준다항 시간 알고리즘이다.
 - **2026-11-27** [지큐티코리아, 글로벌 팁스 선정…양자암호통신 기술 개발에 50억원 확보](https://www.etnews.com/20261127000084) — 전자신문 ⭐⭐  
@@ -655,14 +706,23 @@ _최종 업데이트: 2026-12-21 (KST) · 기간: 대략 2025-10 ~ 2026-10 (일�
 - **(12월 1주 업데이트) FTQC용 소프트웨어 스택 가시화**: Q-CTRL이 Fire Opal FTQC와 오픈소스 Clifford+T 합성기를 내놨고([Q-CTRL](https://q-ctrl.com/blog/q-ctrl-expands-fire-opal-into-fault-tolerant-quantum-computing)), IBM은 구조화 정수 인수분해의 큐비트·토폴리 수를 절반으로 줄였다([arXiv](https://arxiv.org/abs/2612.06046)). 국내 큐노바는 80큐비트 4Fe-4S 계산에서 화학적 정확도를 보고([ZDNet Korea](https://zdnet.co.kr/view/?no=20261202101226)).
 - **(12월 2주 업데이트) AI 에이전트가 양자 스택 운영으로 확장**: Quantum Machines의 자율 보정 에이전트 Quanta([Quantum Machines](https://www.quantum-machines.co/press-release/quanta-agentic-ai-quantum-control/)), Horizon Quantum의 고전 코드→양자 알고리즘 합성 Carbon([Horizon Quantum](https://www.horizonquantum.com/resources/newsroom/horizon-quantum-previews-quantum-algorithm-synthesis-technologycarbonand-showcases-progress-across-all-levels-of-the-quantum-software-stack)) 등 '양자 전문지식 없이 쓰는' 도구가 늘고 있다.
 - **(12월 3주 업데이트) 주요 오픈소스 양자 SDK의 FTQC·2.0 세대 전환 본격화**: Xanadu가 내결함성·유틸리티 규모 워크로드를 겨냥한 'PennyLane 2.0' 오픈 베타를 출시했고([PennyLane](https://www.pennylane.ai/blog/2026/12/your-december-pennylane-roundup)), 구글 Cirq v1.8.0도 FTQC용 Cirq 2.0 실험 기능과 효율적 회로 표현을 도입했다([GitHub](https://github.com/quantumlib/Cirq/releases/tag/v1.8.0)). 이론·응용 측면에서는 상수 깊이 양자회로(QNC⁰)의 AC⁰[p] 대비 무조건적 양자우위가 증명됐고([arXiv](https://arxiv.org/abs/2612.15452)), Moth가 Helios·Nighthawk r2에서 81큐비트 양자 보조 바둑 평가 실험을 공개했다([TQI](https://thequantuminsider.com/2026/12/17/ten-years-after-alphago-moth-turns-go-into-a-test-for-quantum-computers/)).
+- **(12월 4주 업데이트) 양자우위 주장과 고전 반격의 공방, 그리고 HPC 내장형 워크플로**: Aaronson 등은 구글·IBM/Algorithmiq·BlueQubit의 OTOC 우위 실험을 축소 레지스터 기법으로 실험 오차 수준까지 고전 재현했다([arXiv](https://arxiv.org/abs/2612.25068)). 한편 IQM 54큐비트 시스템이 100만 원자 신약 표적 시뮬레이션의 52큐비트 핵심부를 맡아 고전 HCI와 1kcal/mol 이내로 일치했고([IQM](https://iqm.tech/blog/52-qubits-one-million-atoms/)), ORNL Q-IRIS처럼 양자 작업을 HPC 런타임에서 함께 스케줄링하는 도구가 나오고 있다.
 
 ### 항목 (최신순)
+- **2026-12-23** [ORNL software brings quantum computing closer to the HPC ecosystem](https://www.ornl.gov/news/ornl-software-brings-quantum-computing-closer-to-the-hpc-ecosystem/) — Oak Ridge National Laboratory ⭐⭐  
+  오크리지국립연구소(ORNL)가 이기종 런타임 IRIS를 QIR 실행 엔진(QIR-EE)과 연결한 개념증명 프레임워크 'Q-IRIS'를 공개해, 양자 작업을 CPU·GPU 작업과 함께 하나의 워크플로에서 스케줄링하도록 했다.
+- **2026-12-23** [1QBit Announces New Tools and Consulting Services to Assess the Road to Utility-Scale Quantum Computing, and Q-Day](https://www.globenewswire.com/news-release/2026/12/23/3427032/0/en/1qbit-announces-new-tools-and-consulting-services-to-assess-the-road-to-utility-scale-quantum-computing-and-q-day.html) — GlobeNewswire (1QBit) ⭐⭐  
+  1QBit이 양자 아키텍처 설계·자원 추정 툴킷 TopQAD v0.6.0 베타를 공개하고, 이를 활용해 하드웨어 로드맵의 실현 가능성과 Q-Day(암호 해독 시점)를 평가하는 컨설팅을 확대했다.
+- **2026-12-22** [52 qubits, one million atoms](https://iqm.tech/blog/52-qubits-one-million-atoms/) — IQM Quantum Computers ⭐⭐⭐  
+  UCL·TUM·LRZ·NVIDIA·IQM 등 공동연구진이 수용체 ADGRG1의 자가 절단 반응을 100만 원자 이상 모델로 시뮬레이션하면서, 반응 핵심 부분(26전자·26오비탈=52큐비트)을 LRZ의 54큐비트 IQM 시스템 Euro-Q-Exa에서 계산했다(arXiv:2610.23108).
 - **2026-12-17** [Ten Years After AlphaGo, Moth Turns Go Into a Test for Quantum Computers](https://thequantuminsider.com/2026/12/17/ten-years-after-alphago-moth-turns-go-into-a-test-for-quantum-computers/) — The Quantum Insider ⭐⭐  
   양자 소프트웨어 스타트업 Moth가 퀀티누엄 Helios와 IBM Nighthawk r2에서 81큐비트·2,464개 2큐비트 연산으로 고전 AI의 바둑판 형세 평가를 보조하는 양자-고전 하이브리드 실험을 실행했다.
 - **2026-12-16** [Your December PennyLane Roundup: Meet PennyLane 2.0](https://www.pennylane.ai/blog/2026/12/your-december-pennylane-roundup) — PennyLane Blog (Xanadu) ⭐⭐⭐⭐ · [이슈 #87](https://github.com/litkhai/notes-on-quantum/issues/87)  
   Xanadu가 유틸리티 규모 및 내결함성 양자컴퓨팅(FTQC) 워크로드를 겨냥해 아키텍처를 대폭 개편한 오픈소스 양자 SDK 'PennyLane 2.0' 오픈 베타를 12월 16일 출시했다.
 - **2026-12-16** [Cirq v1.8.0 release](https://github.com/quantumlib/Cirq/releases/tag/v1.8.0) — GitHub (quantumlib/Cirq) ⭐⭐⭐  
   구글 Cirq v1.8.0이 출시돼 내결함성 양자컴퓨팅(FTQC)을 위한 Cirq 2.0 프로토타이핑 실험 코드와 더 효율적인 회로 표현 기능을 추가했다.
+- **2026-12-15** [Classical simulation of quantum scrambling experiments (arXiv:2612.25068)](https://arxiv.org/abs/2612.25068) — arXiv ⭐⭐⭐  
+  구글·IBM/Algorithmiq·BlueQubit이 고전 계산 범위를 넘는다고 보고한 OTOC(시간역순 상관함수) 실험들을 '축소 양자 레지스터(RQR)' 기법으로 고전 시뮬레이션해, 수치 오차가 실험 불확도와 비슷하거나 작다고 보고했다(Scott Aaronson 등 공저).
 - **2026-12-09** [Horizon Quantum Previews Quantum Algorithm Synthesis Technology—Carbon](https://www.horizonquantum.com/resources/newsroom/horizon-quantum-previews-quantum-algorithm-synthesis-technologycarbonand-showcases-progress-across-all-levels-of-the-quantum-software-stack) — Horizon Quantum ⭐⭐⭐  
   Horizon Quantum이 C·C++·Python·Rust·Fortran으로 작성한 고전 프로그램에서 양자 알고리즘을 자동 구성하는 알고리즘 합성 계층 'Carbon'을 미리 공개했다.
 - **2026-12-09** [Unconditional quantum advantage at the Razborov-Smolensky frontier](https://arxiv.org/abs/2612.15452) — arXiv ⭐⭐⭐  
